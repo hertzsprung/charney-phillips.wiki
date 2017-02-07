@@ -37,7 +37,14 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * computational mode excited by thermal forcing
   * suggest a C--P staggering as a remedy (but don't name it as such)
 
-* [Arakawa and Moorthi 1988](https://doi.org/10.1175/1520-0469(1988)045<1688:BIIVDS>2.0.CO;2)
+* [Arakawa and Moorthi 1988](https://doi.org/10.1175/1520-0469(1988)045<1688:BIIVDS>2.0.CO;2) ✅
+  * Lorenz's extra DoF spuriously satisfies baroclinic instability condition near top/bottom boundaries
+  * Eigenvalues of linearized QG equations also show this
+  * Stronger static stability increases the spurious waves
+  * Also exists in nonlinear primitive equations
+  * Spurious amplification is removed using additional terms at top/bottom boundaries
+  * Lorenz staggering reduces effective static stability at top/bottom boundaries
+  * PV is not straightforwardly defined for Lorenz staggering
 
 * [Cullen 1989](https://doi.org/10.1016/0021-9991(89)90211-8) ✅
   * Models discontinuous fronts and jumps over orography using Lagrangian moving mesh elements (including hexahedra?)
