@@ -94,15 +94,15 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * dispersion analysis with 3D anelastic model finds C--P to be superior to Lorenz
   * very similar analysis and range of staggerings from Fox-Rabinovitz 1994
 
-* [Arakawa and Konor 1996](https://doi.org/10.1175/1520-0493(1996)124<0511:VDOTPE>2.0.CO;2) 
+* [Arakawa and Konor 1996](https://doi.org/10.1175/1520-0493(1996)124<0511:VDOTPE>2.0.CO;2) ✅
   * C--P originally applied to QG model
   * C--P conserves advected QGPV 
   * Lorenz conserves total energy, mean and variance of theta
-  * Lorenz has computational mode (Tokioka 1978; Arakawa 1988; Cullen and James 1994; Hollingsworth 1995)
   * Spurious short-wave amplification due to baroclinic instability (Arakawa and Moorthi 1988)
-  * C--P has been used for primitive equation models: Krishnamurti 1969, Robert et al. 1972
+  * Compare Lorenz and C--P in idealised 2D tests and 3D baroclinic instability test with random perturbations
 
-* [Konor and Arakawa 1997](https://doi.org/10.1175/1520-0493(1997)125<1649:DOAAMB>2.0.CO;2)
+* [Konor and Arakawa 1997](https://doi.org/10.1175/1520-0493(1997)125<1649:DOAAMB>2.0.CO;2) ✅
+  * Use C--P staggering in a generalised vertical coordinate
 
 * [Cullen et al. 1997](https://doi.org/10.1080/07055900.1997.9687359) ✅
   * C--P reduces spurious gravity waves, better geostrophic adjustment
