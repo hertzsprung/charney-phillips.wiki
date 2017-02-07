@@ -61,8 +61,8 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * best staggerings are Lorenz and Charney--Phillips
   * advocates time-staggering because it provides 2x effective resolution
 
-* [Clark and Haynes 1994](https://doi.org/10.1175/1520-0469(1994)051<2101:EIIEOV>2.0.CO;2)
-  * equatorial inertial instability
+* [Clark and Haynes 1994](https://doi.org/10.1175/1520-0469(1994)051<2101:EIIEOV>2.0.CO;2) ✅ 
+  * 2dz vertical equatorial inertial instability observed in models, might also exist in reality
   * growing modes of any wavenumber are supported by Lorenz staggering
   * wavenumber has upper bound for C--P staggering
 
