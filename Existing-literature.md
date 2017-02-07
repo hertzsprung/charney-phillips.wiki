@@ -60,7 +60,10 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * waves are similar to Arakawa and Moorthi 1988
   * Lorenz model overestimates growth of Stone's nongeostrophy mode ([Stone 1996](https://doi.org/10.1175/1520-0469(1966)023<0390:ONGBS>2.0.CO;2), [1970](https://doi.org/10.1175/1520-0469(1970)027<0721:ONGBSP>2.0.CO;2), [Nakamura 1988](https://doi.org/10.1175/1520-0469(1988)045<3253:SSOBIO>2.0.CO;2)) more than C--P
 
-* [Leslie and Purser 1992](https://doi.org/10.1007/BF01025505)
+* [Leslie and Purser 1992](https://doi.org/10.1007/BF01025505) ✅
+  * Compares unstaggered, Lorenz, C--P and "grid 4"
+  * Order of accuracy more important than staggering
+  * C--P slightly more accurate than others at lower order
 
 * Arakawa and Konor 1994, Comparison of atmospheric models based on the Lorenz and Charney-Phillips grids
 
