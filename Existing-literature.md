@@ -60,6 +60,8 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * waves are similar to Arakawa and Moorthi 1988
   * Lorenz model overestimates growth of Stone's nongeostrophy mode ([Stone 1996](https://doi.org/10.1175/1520-0469(1966)023<0390:ONGBS>2.0.CO;2), [1970](https://doi.org/10.1175/1520-0469(1970)027<0721:ONGBSP>2.0.CO;2), [Nakamura 1988](https://doi.org/10.1175/1520-0469(1988)045<3253:SSOBIO>2.0.CO;2)) more than C--P
 
+* Leslie and Purser 1992
+
 * Arakawa and Konor 1994, Comparison of atmospheric models based on the Lorenz and Charney-Phillips grids
 
 * [Fox-Rabinovitz 1994](https://doi.org/10.1175/1520-0493(1994)122<0377:CDPOVS>2.0.CO;2) ✅
@@ -102,7 +104,11 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 
 * [Konor and Arakawa 1997](https://doi.org/10.1175/1520-0493(1997)125<1649:DOAAMB>2.0.CO;2)
 
-* [Cullen et al. 1997](https://doi.org/10.1080/07055900.1997.9687359)
+* [Cullen et al. 1997](https://doi.org/10.1080/07055900.1997.9687359) ✅
+  * C--P reduces spurious gravity waves, better geostrophic adjustment
+  * Boundary layer calculations require extra averaging with C--P (as Holdaway et al. 2013 part I discuss)
+  * Lorenz solution to Eady waves more noisy earlier on especially near upper boundary, C--P also noisy later
+  * No particular boundary layer problems found with C--P
 
 * [Skamarock et al. 1997](https://doi.org/10.1175/1520-0493(1997)125<0587:PCRSFH>2.0.CO;2) :white_check_mark:
   * A Helmholtz solver that is suitable for nonhydrostatic flows over steep slopes
