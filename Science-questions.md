@@ -1,13 +1,19 @@
 ## Who has made like-for-like comparisons between Lorenz and Charney--Phillips with numerical models?
 * Tokioka 1978
 * Chang 1992
+* Clark and Haynes 1994
 * Sabutis 1994
 * Fox-Rabinovitz 1994
+* Hollingsworth 1995
 * Fox-Rabinovitz 1996
 * Arakawa and Konor 1996
 * Zhu and Smith 2003
 
 ## Who has made analytic comparisons between Lorenz and Charney--Phillips?
+* Bourchtein et al. 2004
+* Bourchtein and Bourchtein 2012
+* Holdaway et al. 2013
+* Girard et al. 2014
 
 ## What models have used C--P?
 ### Operational
