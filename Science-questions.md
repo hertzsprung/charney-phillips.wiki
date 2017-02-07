@@ -7,6 +7,7 @@
 * Hollingsworth 1995
 * Fox-Rabinovitz 1996
 * Arakawa and Konor 1996
+* Cullen et al. 1997
 * Zhu and Smith 2003
 
 ## Who has made analytic comparisons between Lorenz and Charney--Phillips?
