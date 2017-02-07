@@ -1,5 +1,3 @@
-## Estimation of work
-
 This is my attempt to estimate the items of work that I expect to be completed:
 
 1. 1 month -- Recreate one or more Arakawa & Konor 1996 test cases in OpenFOAM
