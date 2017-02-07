@@ -1,15 +1,15 @@
 
 The :white_check_mark: symbol shows those articles where I've finished taking notes.
 
-* [Krishnamurti 1969](https://doi.org/10.1002/qj.49709540511) :white_check_mark:
+* [Krishnamurti 1969](https://doi.org/10.1002/qj.49709540511) ✅
   * Primitive equation model, later to become the FSM GMS, uses C--P staggering (but don't name it as such)
 
-* [Robert et al. 1972](https://doi.org/10.1175/1520-0493(1972)100<0329:AITISF>2.3.CO;2) :white_check_mark:
+* [Robert et al. 1972](https://doi.org/10.1175/1520-0493(1972)100<0329:AITISF>2.3.CO;2) ✅
   * Primitive equation model uses C--P staggering (but don't name it as such)
   
 * [Mesinger 1973](https://doi.org/10.1111/j.2153-3490.1973.tb00629.x)
 
-* [Tokioka 1978](https://www.jstage.jst.go.jp/article/jmsj1965/56/2/56_2_98/_article) :white_check_mark:
+* [Tokioka 1978](https://www.jstage.jst.go.jp/article/jmsj1965/56/2/56_2_98/_article) ✅
   * good vertical dispersion especially important for stratospheric modelling
   * consider 8 staggerings of u,w,rho,p that include Lorenz (their scheme A) and C--P (their scheme B)
   * C--P doesn't have computational mode but still has poor dispersion properties at high wavenumbers (don't properly understand this yet)
@@ -19,10 +19,10 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 
 * [Simmons and Burridge 1981](10.1175/1520-0493(1981)109<0758:AEAAMC>2.0.CO;2)
 
-* [Arakawa and Suarez 1983](https://doi.org/10.1175/1520-0493(1983)111<0034:VDOTPE>2.0.CO;2) :white_check_mark:
+* [Arakawa and Suarez 1983](https://doi.org/10.1175/1520-0493(1983)111<0034:VDOTPE>2.0.CO;2) ✅
   * use Tokioka 1978's C' scheme in a primitive equation model
 
-* [Yakimiw and Girard 1987](https://doi.org/10.1080/07055900.1987.9649277) :white_check_mark:
+* [Yakimiw and Girard 1987](https://doi.org/10.1080/07055900.1987.9649277) ✅
   * staggering chosen to eliminate spurious 2dz waves (Mesinger 1973)
   * compares four vertical discretisations for a global spectral model:
     * FD staggered ([Daley et al. 1976](http://www.tandfonline.com/doi/pdf/10.1080/00046973.1976.9648405)) operational at Canadian Met Centre
@@ -31,14 +31,14 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * Finite difference poorest overall but not by much
   * Girard 1983 reviews more FEM vertical discretisations
 
-* [Schneider 1987](https://doi.org/10.1175/1520-0493(1987)115<2166:AIIVDI>2.0.CO;2) :white_check_mark:
+* [Schneider 1987](https://doi.org/10.1175/1520-0493(1987)115<2166:AIIVDI>2.0.CO;2) ✅
   * Lorenz staggering that is inconsistent with the continuous equations (shown by trying to invert a square matrix that is singular -- system is overdetermined)
   * computational mode excited by thermal forcing
   * suggest a C--P staggering as a remedy (but don't name it as such)
 
 * [Arakawa and Moorthi 1988](https://doi.org/10.1175/1520-0469(1988)045<1688:BIIVDS>2.0.CO;2)
 
-* [Cullen 1989](https://doi.org/10.1016/0021-9991(89)90211-8) :white_check_mark:
+* [Cullen 1989](https://doi.org/10.1016/0021-9991(89)90211-8) ✅
   * Models discontinuous fronts and jumps over orography using Lagrangian moving mesh elements (including hexahedra?)
   * Uses C--P but seems to store T and θ at half-levels
 
@@ -46,7 +46,7 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 
 * [Laprise and Girard 1990](https://doi.org/10.1175/1520-0442(1990)003<0032:ASGCMU>2.0.CO;2)
 
-* [Chang 1992](https://doi.org/10.1175/1520-0469(1992)049<2452:RNMOTE>2.0.CO;2) :white_check_mark:
+* [Chang 1992](https://doi.org/10.1175/1520-0469(1992)049<2452:RNMOTE>2.0.CO;2) ✅
   * compares Lorenz and C--P variants of QG model and primitive equation model
   * spurious waves found in Lorenz QG model
   * spurious waves found in Lorenz and slower-growing spurious waves in C--P primitive equation model
@@ -56,7 +56,7 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 
 * Arakawa and Konor 1994, Comparison of atmospheric models based on the Lorenz and Charney-Phillips grids
 
-* [Fox-Rabinovitz 1994](https://doi.org/10.1175/1520-0493(1994)122<0377:CDPOVS>2.0.CO;2) :white_check_mark:
+* [Fox-Rabinovitz 1994](https://doi.org/10.1175/1520-0493(1994)122<0377:CDPOVS>2.0.CO;2) ✅
   * compares dispersion properties for lots of staggerings with primitive equation model
   * best staggerings are Lorenz and Charney--Phillips
   * advocates time-staggering because it provides 2x effective resolution
@@ -66,7 +66,7 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * growing modes of any wavenumber are supported by Lorenz staggering
   * wavenumber has upper bound for C--P staggering
 
-* [Sabutis 1994](https://doi.org/10.1175/1520-0493(1994)122<2868:TCOAVG>2.0.CO;2) :white_check_mark:
+* [Sabutis 1994](https://doi.org/10.1175/1520-0493(1994)122<2868:TCOAVG>2.0.CO;2) ✅
   * compares unstaggered, Lorenz and C--P staggerings in zonally-averaged 2.5D model of the middle atmosphere
   * finds spurious waves propagating vertically with Lorenz staggering
   * closely follows Tokioka 1978's dispersion analysis but with a different equation set
@@ -78,11 +78,11 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * Uses test with 10-layer model with heating at top and cooling at bottom
   * could lead to spurious rainfall and convection
 
-* [Qian et al. 1998](https://doi.org/10.1175/1520-0493(1998)126<0747:AGNSLA>2.0.CO;2) :white_check_mark:
+* [Qian et al. 1998](https://doi.org/10.1175/1520-0493(1998)126<0747:AGNSLA>2.0.CO;2) ✅
   * Semi-implicit semi-Lagrangian global model using C--P staggering
   * Did this model get developed further?
 
-* [Fox-Rabinovitz 1996](https://doi.org/10.1175/1520-0493(1996)124<0498:CDPOSG>2.0.CO;2) :white_check_mark:
+* [Fox-Rabinovitz 1996](https://doi.org/10.1175/1520-0493(1996)124<0498:CDPOSG>2.0.CO;2) ✅
   * dispersion analysis with 3D anelastic model finds C--P to be superior to Lorenz
   * very similar analysis and range of staggerings from Fox-Rabinovitz 1994
 
@@ -109,25 +109,25 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 of pressure lies between two zeros of potential temperature"
   * suggest further investigation with non-zero background flow and diabatic/orographically-forced modes
 
-* [Bell 2003](https://doi.org/10.1175/1520-0493(2003)131<1498:COPVOL>2.0.CO;2) :white_check_mark:
+* [Bell 2003](https://doi.org/10.1175/1520-0493(2003)131<1498:COPVOL>2.0.CO;2) ✅
   * distinguishes between original Lorenz and modified Lorenz staggerings
   * original Lorenz used by Lorenz 1960, Arakawa and Lamb 1997
   * modified Lorenz was used by Tokioka 1978, Simmons and Burridge 1981, Arakawa and Suarez 1983
   * formulates QGPV-conserving scheme using modified Lorenz staggering
 
-* [Zhu and Smith 2003](https://doi.org/10.1256/qj.02.78) :white_check_mark:
+* [Zhu and Smith 2003](https://doi.org/10.1256/qj.02.78) ✅
   * compare Lorenz and C--P variants of a three-layer hurricane model
   * computational mode in temperature triggered by latent heat release with Lorenz staggering
   * Anthes et al. 1979 and Anthes 1972 use "A-grid" (this is not the Arakawa A-grid!) but it still suffers from a computational mode
   * Tokioka 1978 advocated the A-grid but Arakawa and Moorthi 1988 showed why Tokioka was mistaken
   * computational mode is present in any staggering with horizontal velocity and theta collocated, not just Lorenz staggering
 
-* [Zadra et al. 2004](https://doi.org/10.1256/qj.03.208) :white_check_mark:
+* [Zadra et al. 2004](https://doi.org/10.1256/qj.03.208) ✅
   * GEM3 uses collocation in the vertical
   * "Vertical diffusion is essential to prevent the growth of spurious modes near the surface"
   * vertically propagating 2dz waves due to dynamical core (footnote on p.2549)
 
-* [Bourchtein et al. 2004](https://doi.org/10.1016/S0377-0427(03)00640-X) :white_check_mark:
+* [Bourchtein et al. 2004](https://doi.org/10.1016/S0377-0427(03)00640-X) ✅
   * analysis of well-posedness of linearized, vertically-discrete hydrostatic equations
   * find that both Lorenz and C--P are well-posed
 
@@ -136,13 +136,15 @@ of pressure lies between two zeros of potential temperature"
   * FEM suffers less from Lorenz computational mode
   * Holdaway et al. 2013 Part I say that ECMWF (presumably the FEM) is a modification of the Lorenz staggering
 
-* [Thuburn and Woolings 2005](https://doi.org/10.1016/j.jcp.2004.08.018)
+* [Thuburn and Woolings 2005](https://doi.org/10.1016/j.jcp.2004.08.018) ✅ 
   * Exhaustive testing of vertical configurations (vertical coordinate, prognostic variables, and staggering)
+  * minor sensitivity to equations for thermodynamic variables in advective/flux form
+  * computational modes can be suppressed by filtering, but filtering itself can be damaging (to conservation, for example)
 
-* [Girard et al. 2005](https://doi.org/10.1175/MWR2931.1) :white_check_mark:
+* [Girard et al. 2005](https://doi.org/10.1175/MWR2931.1) ✅
   * Canadian MC2 model uses a form of C--P with a generalised buoyancy variable collated with w at half-levels
 
-* [Davies et al. 2005](https://doi.org/10.1256/qj.04.101) :white_check_mark:
+* [Davies et al. 2005](https://doi.org/10.1256/qj.04.101) ✅
   * UKMO EndGame model uses C--P staggering
   * Main drawback of C--P: temperature at pressure points is approximated by vertical averaging, but this is not appropriate in the lowest layer where there are large temperature gradients
   * EndGame works around this by assuming θ at the pressure point is the same as θ at the half-level immediately above (if I understand correctly)
@@ -151,24 +153,24 @@ of pressure lies between two zeros of potential temperature"
 
 * [Toy and Randall 2007](https://doi.org/10.1016/j.jcp.2006.08.022)
 
-* [XueSheng et al. 2007](https://doi.org/10.1007/s11430-007-0124-7) :white_check_mark:
+* [XueSheng et al. 2007](https://doi.org/10.1007/s11430-007-0124-7) ✅
   * Chinese GRAPES model uses C--P staggering
   
-* [Krishnamurti et al. 2007](https://doi.org/10.1111/j.1600-0870.2007.00278.x) :white_check_mark:
+* [Krishnamurti et al. 2007](https://doi.org/10.1111/j.1600-0870.2007.00278.x) ✅
   * Florida State University Global Spectral Model (FSU GSM) uses C--P staggering
 
-* [Melvin et al. 2010](https://doi.org/10.1002/qj.603) :white_check_mark:
+* [Melvin et al. 2010](https://doi.org/10.1002/qj.603) ✅
   * UKMO vertical slice model uses C--P staggering
 
-* [Durran and Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) :white_check_mark:
+* [Durran and Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) ✅
   * Use C--P staggering to test their IMEX timestepping
 
-* [Bourchtein and Bourchtein 2012](https://doi.org/10.1016/j.cam.2011.05.037) :white_check_mark:
+* [Bourchtein and Bourchtein 2012](https://doi.org/10.1016/j.cam.2011.05.037) ✅
   * mathematical analysis of vertical modes for hydrostatic models in generalised vertical coordinates
   * explains why the Lorenz computational mode does not appear in their analysis (but acknowledges that it does exist nonetheless)
   * find that a discretisation using Lorenz staggering closely approximates the continuous equations
-  
-* Holdaway et al. 2013 ([Part I](https://doi.org/10.1002/qj.2016) :white_check_mark:, [Part II](https://doi.org/10.1002/qj.2017))
+
+* Holdaway et al. 2013 ([Part I](https://doi.org/10.1002/qj.2016) ✅:, [Part II](https://doi.org/10.1002/qj.2017))
   * investigates physics-dynamics coupling
   * Must choose a combination of: vertical coordinate, prognostic variables (three velocity and two thermodynamic), and staggering
   * One optimal configuration for dynamical core is height/theta+pressure/C--P
@@ -184,19 +186,19 @@ of pressure lies between two zeros of potential temperature"
   * Unusual variant of C--P with T, w, μ (?) and ζdot (geopotential tendency) at half-levels, and quarter-levels near lower boundary
   * Discuss phases speeds for C--P, two variants of Lorenz, and collated: C--P slightly closer to exact speed
 
-* [Wood et al. 2014](https://doi.org/10.1002/qj.2235) :white_check_mark:
+* [Wood et al. 2014](https://doi.org/10.1002/qj.2235) ✅
   * SISL nonhydrostatic deep atmosphere model using C--P staggering
 
-* [Guerra and Ullrich 2016](https://doi.org/10.5194/gmd-9-2007-2016) :white_check_mark:
+* [Guerra and Ullrich 2016](https://doi.org/10.5194/gmd-9-2007-2016) ✅
   * local, flow-dependent hyperviscosity is applied in the vertical, akin to advective upwinding
   * Schär wave test shows spurious oscillations in vertical velocity on vertically-collocated mesh that is not present on Lorenz or C--P staggerings
   * Straka density current test reveals **problem with advection of θ** that leads to a discontinuity at the lower boundary (p. 2019)
   * Not clear whether rising bubble tests are performed on collocated/Lorenz/C--P mesh
   
-* [Cotter and Kuzmin 2016](https://doi.org/10.1016/j.jcp.2016.02.021) :white_check_mark:
+* [Cotter and Kuzmin 2016](https://doi.org/10.1016/j.jcp.2016.02.021) ✅
   * Upwind DG advection scheme for temperature
   * A new limiter for advection schemes in C--P space
   
-* [Yamazaki et al. 2016](https://arxiv.org/abs/1611.04929) :white_check_mark:
+* [Yamazaki et al. 2016](https://arxiv.org/abs/1611.04929) ✅
   * A new advection scheme for temperature
   * Upwind DG method in the horizontal blended with Streamline Upwind Petrov Galerkin (SUPG) method in the vertical direction
