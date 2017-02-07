@@ -42,7 +42,8 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * Models discontinuous fronts and jumps over orography using Lagrangian moving mesh elements (including hexahedra?)
   * Uses C--P but seems to store T and θ at half-levels
 
-* [Tanguay et al. 1990](https://doi.org/10.1175/1520-0493(1990)118<1970:ASISLF>2.0.CO;2)
+* [Tanguay et al. 1990](https://doi.org/10.1175/1520-0493(1990)118<1970:ASISLF>2.0.CO;2) ✅
+  * Use C--P staggering in a SISL fully-compressible regional model
 
 * [Laprise and Girard 1990](https://doi.org/10.1175/1520-0442(1990)003<0032:ASGCMU>2.0.CO;2)
 
@@ -149,9 +150,9 @@ of pressure lies between two zeros of potential temperature"
   * Main drawback of C--P: temperature at pressure points is approximated by vertical averaging, but this is not appropriate in the lowest layer where there are large temperature gradients
   * EndGame works around this by assuming θ at the pressure point is the same as θ at the half-level immediately above (if I understand correctly)
 
-* [Thuburn 2006](https://doi.org/10.1256/qj.06.10)
-
-* [Toy and Randall 2007](https://doi.org/10.1016/j.jcp.2006.08.022)
+* [Toy and Randall 2007](https://doi.org/10.1016/j.jcp.2006.08.022) ✅
+  * Extend analysis from Thuburn and Woolings 2005
+  * Using Exner instead of pressure is also optimal
 
 * [XueSheng et al. 2007](https://doi.org/10.1007/s11430-007-0124-7) ✅
   * Chinese GRAPES model uses C--P staggering
@@ -170,7 +171,7 @@ of pressure lies between two zeros of potential temperature"
   * explains why the Lorenz computational mode does not appear in their analysis (but acknowledges that it does exist nonetheless)
   * find that a discretisation using Lorenz staggering closely approximates the continuous equations
 
-* Holdaway et al. 2013 ([Part I](https://doi.org/10.1002/qj.2016) ✅:, [Part II](https://doi.org/10.1002/qj.2017))
+* Holdaway et al. 2013 ([Part I](https://doi.org/10.1002/qj.2016) ✅, [Part II](https://doi.org/10.1002/qj.2017) ✅)
   * investigates physics-dynamics coupling
   * Must choose a combination of: vertical coordinate, prognostic variables (three velocity and two thermodynamic), and staggering
   * One optimal configuration for dynamical core is height/theta+pressure/C--P
@@ -178,7 +179,9 @@ of pressure lies between two zeros of potential temperature"
   * Richardson number can be calculated straightforwardly on Lorenz grid but C--P requires averaging
   * Lorenz provides cleaner route for energy conservation than C--P
   * Model comparison is OK but less general than steady/time-variant decomposition
-  * Does the BL scheme suppress the Lorenz computational mode?
+
+  * BL scheme modifies but doesn't entirely suppress the Lorenz computational mode
+
 
 * [Girard et al. 2014](https://doi.org/10.1175/MWR-D-13-00255.1) ✅ 
   * Canadian GEM4 model uses C--P staggering
