@@ -1,3 +1,8 @@
+## Has anyone discussed advection schemes for C--P?
+  * Guerra and Ullrich 2016
+  * Yamazaki et al. 2016
+  * Cotter and Kuzmin 2016
+
 ## Who has made like-for-like comparisons between Lorenz and Charney--Phillips with numerical models?
 * Tokioka 1978
 * Chang 1992
@@ -35,7 +40,3 @@
 
 ## What evidence is there for the Lorenz computational mode?
 ## What evidence is there that C--P is superior to Lorenz?
-## Has anyone discussed advection schemes for C--P?
-  * Guerra and Ullrich 2016
-  * Yamazaki et al. 2016
-  * Cotter and Kuzmin 2016
