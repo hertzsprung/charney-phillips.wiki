@@ -6,8 +6,6 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 
 * [Robert et al. 1972](https://doi.org/10.1175/1520-0493(1972)100<0329:AITISF>2.3.CO;2) ✅
   * Primitive equation model uses C--P staggering (but don't name it as such)
-  
-* [Mesinger 1973](https://doi.org/10.1111/j.2153-3490.1973.tb00629.x)
 
 * [Tokioka 1978](https://www.jstage.jst.go.jp/article/jmsj1965/56/2/56_2_98/_article) ✅
   * good vertical dispersion especially important for stratospheric modelling
@@ -16,9 +14,6 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * choose another staggering (their scheme C') with w and p collated at half-levels, u and rho collated at full-levels, already used by [Shuman and Hovermale 1968](https://doi.org/10.1175/1520-0450(1968)007<0525:AOSLPE>2.0.CO;2), [Kasahara and Washington 1967](https://doi.org/10.1175/1520-0493(1967)095<0389:NGGCMO>2.3.CO;2)
   
 * H Sundquist 1979, Vertical coordinates and related discretization, GARP Report 17 Volume II, World Meteorological Organization, Geneva, 1--150
-
-* [Simmons and Burridge 1981](https://doi.org/10.1175/1520-0493(1981)109<0758:AEAAMC>2.0.CO;2)
-  * FEM unstaggered?
 
 * [Arakawa and Suarez 1983](https://doi.org/10.1175/1520-0493(1983)111<0034:VDOTPE>2.0.CO;2) ✅
   * use Tokioka 1978's C' scheme in a primitive equation model
