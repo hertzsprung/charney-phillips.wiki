@@ -175,10 +175,11 @@ of pressure lies between two zeros of potential temperature"
   * Model comparison is OK but less general than steady/time-variant decomposition
   * Does the BL scheme suppress the Lorenz computational mode?
 
-* [Girard et al. 2014](https://doi.org/10.1175/MWR-D-13-00255.1)
+* [Girard et al. 2014](https://doi.org/10.1175/MWR-D-13-00255.1) ✅ 
   * Canadian GEM4 model uses C--P staggering
   * GEM3 model used collation in the vertical that caused spurious 2Δz waves (Zadra et al. 2004)
-  * Lots of discussion on staggering configurations and lots of citations
+  * Unusual variant of C--P with T, w, μ (?) and ζdot (geopotential tendency) at half-levels, and quarter-levels near lower boundary
+  * Discuss phases speeds for C--P, two variants of Lorenz, and collated: C--P slightly closer to exact speed
 
 * [Wood et al. 2014](https://doi.org/10.1002/qj.2235) :white_check_mark:
   * SISL nonhydrostatic deep atmosphere model using C--P staggering
