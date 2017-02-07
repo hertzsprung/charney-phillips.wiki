@@ -18,6 +18,7 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 * H Sundquist 1979, Vertical coordinates and related discretization, GARP Report 17 Volume II, World Meteorological Organization, Geneva, 1--150
 
 * [Simmons and Burridge 1981](10.1175/1520-0493(1981)109<0758:AEAAMC>2.0.CO;2)
+  * FEM unstaggered?
 
 * [Arakawa and Suarez 1983](https://doi.org/10.1175/1520-0493(1983)111<0034:VDOTPE>2.0.CO;2) ✅
   * use Tokioka 1978's C' scheme in a primitive equation model
@@ -45,7 +46,11 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 * [Tanguay et al. 1990](https://doi.org/10.1175/1520-0493(1990)118<1970:ASISLF>2.0.CO;2) ✅
   * Use C--P staggering in a SISL fully-compressible regional model
 
-* [Laprise and Girard 1990](https://doi.org/10.1175/1520-0442(1990)003<0032:ASGCMU>2.0.CO;2)
+* [Laprise and Girard 1990](https://doi.org/10.1175/1520-0442(1990)003<0032:ASGCMU>2.0.CO;2) ✅
+  * Spectral piecewise-constant finite element
+  * Continues work from Yakimiw and Girard 1987
+  * arbitrary staggering of thermodynamic/momentum variables is supported
+  * Compares vertically staggered/unstaggered, finds only some minor differences
 
 * [Chang 1992](https://doi.org/10.1175/1520-0469(1992)049<2452:RNMOTE>2.0.CO;2) ✅
   * compares Lorenz and C--P variants of QG model and primitive equation model
