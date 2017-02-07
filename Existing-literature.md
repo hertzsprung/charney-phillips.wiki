@@ -19,13 +19,13 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * use Tokioka 1978's C' scheme in a primitive equation model
 
 * [Yakimiw and Girard 1987](https://doi.org/10.1080/07055900.1987.9649277) ✅
-  * staggering chosen to eliminate spurious 2dz waves (Mesinger 1973)
   * compares four vertical discretisations for a global spectral model:
     * FD staggered ([Daley et al. 1976](http://www.tandfonline.com/doi/pdf/10.1080/00046973.1976.9648405)) operational at Canadian Met Centre
     * Constant FE staggered/unstaggered
     * Linear FE unstaggered ([Staniforth and Daley 1977](https://doi.org/10.1175/1520-0493(1977)105<1108:AFEFFT>2.0.CO;2))
   * Finite difference poorest overall but not by much
   * Girard 1983 reviews more FEM vertical discretisations
+  * staggering chosen to eliminate spurious 2dz waves -- but does this refer to vertical or horizontal staggering? [Mesinger 1973](https://doi.org/10.1111/j.2153-3490.1973.tb00629.x)
 
 * [Schneider 1987](https://doi.org/10.1175/1520-0493(1987)115<2166:AIIVDI>2.0.CO;2) ✅
   * Lorenz staggering that is inconsistent with the continuous equations (shown by trying to invert a square matrix that is singular -- system is overdetermined)
