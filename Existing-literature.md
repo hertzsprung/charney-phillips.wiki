@@ -86,10 +86,6 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * Uses test with 10-layer model with heating at top and cooling at bottom
   * could lead to spurious rainfall and convection
 
-* [Qian et al. 1998](https://doi.org/10.1175/1520-0493(1998)126<0747:AGNSLA>2.0.CO;2) ✅
-  * Semi-implicit semi-Lagrangian global model using C--P staggering
-  * Did this model get developed further?
-
 * [Fox-Rabinovitz 1996](https://doi.org/10.1175/1520-0493(1996)124<0498:CDPOSG>2.0.CO;2) ✅
   * dispersion analysis with 3D anelastic model finds C--P to be superior to Lorenz
   * very similar analysis and range of staggerings from Fox-Rabinovitz 1994
@@ -113,6 +109,10 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 * [Skamarock et al. 1997](https://doi.org/10.1175/1520-0493(1997)125<0587:PCRSFH>2.0.CO;2) :white_check_mark:
   * A Helmholtz solver that is suitable for nonhydrostatic flows over steep slopes
   * Lorenz staggering complicates the Helmholtz solver, the problem is not present with C--P staggering (see very end of section 2)
+
+* [Qian et al. 1998](https://doi.org/10.1175/1520-0493(1998)126<0747:AGNSLA>2.0.CO;2) ✅
+  * Semi-implicit semi-Lagrangian global model using C--P staggering
+  * Did this model get developed further?
 
 * [Thuburn et al. 2002](https://doi.org/10.1256/003590002320603403) ✅ 
   * section 5 discusses C--P
