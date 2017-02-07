@@ -73,7 +73,10 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
 
 * [Cullen and James 1994](https://digital.nmla.metoffice.gov.uk/file/sdb%3AdigitalFile|38388ae5-134a-4d00-87cc-72b3a4b7de9b/)
 
-* [Hollingsworth 1995](http://www.ecmwf.int/en/elibrary/9943-spurious-mode-lorenz-arrangement-y-and-t-which-does-not-exist-charney-phillips)
+* [Hollingsworth 1995](http://www.ecmwf.int/en/elibrary/9943-spurious-mode-lorenz-arrangement-y-and-t-which-does-not-exist-charney-phillips) ✅ 
+  * Originally written in 1975
+  * Uses test with 10-layer model with heating at top and cooling at bottom
+  * could lead to spurious rainfall and convection
 
 * [Qian et al. 1998](https://doi.org/10.1175/1520-0493(1998)126<0747:AGNSLA>2.0.CO;2) :white_check_mark:
   * Semi-implicit semi-Lagrangian global model using C--P staggering
