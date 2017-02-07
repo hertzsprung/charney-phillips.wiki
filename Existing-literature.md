@@ -82,7 +82,8 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * finds spurious waves propagating vertically with Lorenz staggering
   * closely follows Tokioka 1978's dispersion analysis but with a different equation set
 
-* [Cullen and James 1994](https://digital.nmla.metoffice.gov.uk/file/sdb%3AdigitalFile|38388ae5-134a-4d00-87cc-72b3a4b7de9b/)
+* [Cullen and James 1994](https://digital.nmla.metoffice.gov.uk/file/sdb%3AdigitalFile|38388ae5-134a-4d00-87cc-72b3a4b7de9b/) ✅
+  * This UKMO tech report is largely repeated as a peer-reviewed paper
 
 * [Hollingsworth 1995](http://www.ecmwf.int/en/elibrary/9943-spurious-mode-lorenz-arrangement-y-and-t-which-does-not-exist-charney-phillips) ✅ 
   * Originally written in 1975
@@ -108,6 +109,7 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * Boundary layer calculations require extra averaging with C--P (as Holdaway et al. 2013 part I discuss)
   * Lorenz solution to Eady waves more noisy earlier on especially near upper boundary, C--P also noisy later
   * No particular boundary layer problems found with C--P
+  * able to obtain energy conservation on C--P using a semi-implicit method
 
 * [Skamarock et al. 1997](https://doi.org/10.1175/1520-0493(1997)125<0587:PCRSFH>2.0.CO;2) :white_check_mark:
   * A Helmholtz solver that is suitable for nonhydrostatic flows over steep slopes
