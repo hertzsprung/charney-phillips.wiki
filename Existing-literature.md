@@ -99,14 +99,18 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * A Helmholtz solver that is suitable for nonhydrostatic flows over steep slopes
   * Lorenz staggering complicates the Helmholtz solver, the problem is not present with C--P staggering (see very end of section 2)
 
+* [Thuburn et al. 2002](https://doi.org/10.1256/003590002320603403) ✅ 
+  * section 5 discusses C--P
+  * argue that pressure and θ are best prognosed for rotating atmosphere at rest, being staggered with C--P
+  * "each zero of potential temperature lies between two zeros of pressure (except at the boundary), and each zero
+of pressure lies between two zeros of potential temperature"
+  * suggest further investigation with non-zero background flow and diabatic/orographically-forced modes
+
 * [Bell 2003](https://doi.org/10.1175/1520-0493(2003)131<1498:COPVOL>2.0.CO;2) :white_check_mark:
   * distinguishes between original Lorenz and modified Lorenz staggerings
   * original Lorenz used by Lorenz 1960, Arakawa and Lamb 1997
   * modified Lorenz was used by Tokioka 1978, Simmons and Burridge 1981, Arakawa and Suarez 1983
   * formulates QGPV-conserving scheme using modified Lorenz staggering
-
-* [Thuburn et al. 2002](https://doi.org/10.1256/003590002320603403)
-  * section 5 discusses C--P
 
 * [Zhu and Smith 2003](https://doi.org/10.1256/qj.02.78) :white_check_mark:
   * compare Lorenz and C--P variants of a three-layer hurricane model
