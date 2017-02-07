@@ -137,10 +137,11 @@ of pressure lies between two zeros of potential temperature"
   * analysis of well-posedness of linearized, vertically-discrete hydrostatic equations
   * find that both Lorenz and C--P are well-posed
 
-* [Untch and Hortal 2004](https://doi.org/10.1256/qj.03.173)
-  * vertical finite-elements for ECMWF compared with Lorenz and C--P finite difference
-  * FEM suffers less from Lorenz computational mode
-  * Holdaway et al. 2013 Part I say that ECMWF (presumably the FEM) is a modification of the Lorenz staggering
+* [Untch and Hortal 2004](https://doi.org/10.1256/qj.03.173) ✅
+  * vertical unstaggered finite-elements for ECMWF compared with Lorenz and C--P finite difference
+  * says that staggering is problematic for semi-Lagrangian advection
+  * the FE method damps the Lorenz computational mode, suggest higher-order FE might even eliminate it
+  * Holdaway et al. 2013 Part I say that ECMWF (presumably the FEM) is a modification of the Lorenz staggering -- is this true or is it unstaggered?
 
 * [Thuburn and Woolings 2005](https://doi.org/10.1016/j.jcp.2004.08.018) ✅ 
   * Exhaustive testing of vertical configurations (vertical coordinate, prognostic variables, and staggering)
