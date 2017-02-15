@@ -1,5 +1,5 @@
 
-The :white_check_mark: symbol shows those articles where I've finished taking notes.
+The ✅ symbol shows those articles where I've finished taking notes.
 
 * [Krishnamurti 1969](https://doi.org/10.1002/qj.49709540511) ✅
   * Primitive equation model, later to become the FSM GMS, uses C--P staggering (but don't name it as such)
@@ -113,7 +113,7 @@ The :white_check_mark: symbol shows those articles where I've finished taking no
   * No particular boundary layer problems found with C--P
   * able to obtain energy conservation on C--P using a semi-implicit method
 
-* [Skamarock et al. 1997](https://doi.org/10.1175/1520-0493(1997)125<0587:PCRSFH>2.0.CO;2) :white_check_mark:
+* [Skamarock et al. 1997](https://doi.org/10.1175/1520-0493(1997)125<0587:PCRSFH>2.0.CO;2) ✅
   * A Helmholtz solver that is suitable for nonhydrostatic flows over steep slopes
   * Lorenz staggering complicates the Helmholtz solver, the problem is not present with C--P staggering (see very end of section 2)
 
