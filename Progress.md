@@ -24,6 +24,13 @@ Charney--Phillips: [[https://github.com/hertzsprung/charney-phillips/blob/master
 
 # What next?
 
-I might find that I don't have time to explore the generalised C--P Euler model because we will need a reasonable theta_f advection scheme first.  Hilary says this is fine.  But if this is the case, **I need to review existing literature to discover what schemes have already been tried**.
+I was thinking of using the cubicFit code to approximate gradients at faces rather than using it to approximate (interpolation) values.  However, cubicFit uses cell-centre data (`T`) and we are using face data (`T_f`) for Charney--Phillips!  So we need a different stencil?  How about this upwind-biased stencil which has twelve points:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/upwindBiasedFaceStencil.svg]]
+
+You find the opposing faces of `f` and then find the faces that share vertices with the original face, `f`, or the opposing faces.
 
 Once I have a scheme that gives reasonable results for the horizontal advection test then I should also try vertical advection and solid body rotation on a plane.
+
+I might find that I don't have time to explore the generalised C--P Euler model because we will need a reasonable theta_f advection scheme first.  Hilary says this is fine.  But if this is the case, **I need to review existing literature to discover what schemes have already been tried**.
+
