@@ -26,7 +26,7 @@ Charney--Phillips: [[https://github.com/hertzsprung/charney-phillips/blob/master
 
 I was thinking of using the cubicFit code to approximate gradients at faces rather than using it to approximate (interpolation) values.  However, cubicFit uses cell-centre data (`T`) and we are using face data (`T_f`) for Charney--Phillips!  So we need a different stencil?  How about this upwind-biased stencil which has twelve points:
 
-[[https://github.com/hertzsprung/charney-phillips/blob/master/src/upwindBiasedFaceStencil.svg]]
+[[https://cdn.rawgit.com/hertzsprung/charney-phillips/8b2c9c32/src/upwindBiasedFaceStencil.svg]]
 
 You find the opposing faces of `f` and then find the faces that share vertices with the original face, `f`, or the opposing faces.
 
