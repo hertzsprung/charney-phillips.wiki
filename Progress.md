@@ -37,6 +37,7 @@ Before I embark upon coding all of this:
 
 1. Can I think of simpler ways of calculating gradients using existing OpenFOAM machinery?
 2. Should I code up Durran & Blossey's C--P advection scheme and see how it behaves?
+  * this will be `db/dt + <<u>^z delta_x b>^x + <<w>^z delta_z b>^z = 0`
 
 Once I have a scheme that gives reasonable results for the horizontal advection test then I should also try vertical advection and solid body rotation on a plane.
 
