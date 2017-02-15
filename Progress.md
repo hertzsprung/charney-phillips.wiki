@@ -16,7 +16,10 @@ Grid-scale errors are visible in the theta_f field by t=3200s:
 We wondered whether this problem was due to inaccurate advection of theta_f.  So we thought we should investigate the advection scheme that was being used inside the Euler solver, ExnerFoamCP.
 
 # Advection of theta_f
-I've extracted the advection of theta_f into its own solver, [`advectiveFoamF`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/applications/solvers/advection/advectiveFoam/advectiveFoamF).  I tried comparing `advectiveFoamF` with the flux-form solver, [`advectionFoam`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/applications/solvers/advection/advectionFoam) with linear interpolation.  These are the results from the Schär horizontal advection test without any orography at t=10000s:
+I've extracted the advection of theta_f into its own solver, [`advectiveFoamF`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/applications/solvers/advection/advectiveFoam/advectiveFoamF).
+The advection of `T_f` uses `U_f & fvc::interpolate(fvc::grad(Tf))` which is the simplest scheme we could think of.
+
+I tried comparing `advectiveFoamF` with the flux-form solver, [`advectionFoam`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/applications/solvers/advection/advectionFoam) with linear interpolation.  These are the results from the Schär horizontal advection test without any orography at t=10000s:
 
 Lorenz: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cellcentre-linear-horizontal-advection.png]]
 
