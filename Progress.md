@@ -33,13 +33,26 @@ I was thinking of using the cubicFit code to approximate gradients at faces rath
 
 You find the opposing faces of `f` and then find the faces that share vertices with the original face, `f`, or the opposing faces.  I'm not sure what polynomial I'd want to fit to this stencil.  It looks like we have 5 locations in each direction so we could fit a quartic?  But a tensor product of a quartic would have 16 terms and our stencil above only has 12 points, so something would have to be dropped.  Could a stability analysis help us again?
 
-Before I embark upon coding all of this:
-
-1. Can I think of simpler ways of calculating gradients using existing OpenFOAM machinery?
-2. Should I code up Durran & Blossey's C--P advection scheme and see how it behaves?
-  * this will be `db/dt + <<u>^z delta_x b>^x + <<w>^z delta_z b>^z = 0`
+Before I embark upon coding all of this, can I think of simpler ways of calculating gradients using existing OpenFOAM machinery?
 
 Once I have a scheme that gives reasonable results for the horizontal advection test then I should also try vertical advection and solid body rotation on a plane.
 
 I might find that I don't have time to explore the generalised C--P Euler model because we will need a reasonable theta_f advection scheme first.  Hilary says this is fine.  But if this is the case, **I need to review existing literature to discover what schemes have already been tried**.
 
+# Durran & Blossey 2012 theta advection
+
+[Durran & Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) describe a compressible Boussinesq model that has a Charney--Phillip staggering and a simplistic centred differencing of theta.  Equation 41 describes theta advection:
+
+    db/dt + <<u>^z delta_x b>^x + <<w>^z delta_z b>^z = 0
+
+where `<a>^x` denotes a two-point average of `a` in the `x` direction, and `delta_x` is a two-point derivative in the `x` direction.
+
+I've [implemented this advection scheme in python](https://github.com/hertzsprung/charney-phillips/tree/master/src/durran-blossey) and performed the same horizontal advection test.
+
+Here's the tracer at t=0s, 5000s and 1000s.  Notice that it's correctly positioned but highly diffused:
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b.svg]]
+
+Here's the errors at t=5000s and 10000s, note that the color scale is saturated:
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b_error.svg]]
+
+Not sure if there are any bugs in my python implementation but I suspect the numerical diffusion is because there's a lot of averaging in the discretisation.
