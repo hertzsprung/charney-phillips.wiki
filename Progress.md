@@ -1,6 +1,21 @@
+# Generalised Charney--Phillips formulation
+The idea of the generalised formulation is to store zero values at faces that oriented vertically.  In order to do this, we dot the unit vector of gravity with the unit normal of each face, then multiply by the value of theta to obtain a prognostic variable, `b_f`:
+
+    b_f = theta_f * ghat . n
+
+We can reconstruct theta at cell centres like this:
+
+    theta = reconstruct(b_f * |S_f|) . ghat
+
+And recover theta_f like this:
+
+    theta_f = |b_f| + (1-|ghat|) * interpolate(theta)
+
+We intend to advect `theta_f` by some means.  We cannot advect `b_f` directly because a value of `b_f` depends on the angle of the face.
+
 # Arakawa & Konor 1996 single-layer heating
 
-We have a generalised Charney--Phillips formulation (to be documented) that is implemented in an OpenFOAM model of the Euler equations.  We wanted to compare results on a uniform 2D mesh, so we chose to reproduce the Arakawa and Konor 1996 radiative heating test on an x--z plane.  We tested using ExnerFoamH (the Lorenz variant of the model from Weller and Shahrokhi 2014), and ExnerFoamCP (the Charney--Phillips variant that is being developed).  The mesh has 16x40 cells.  I tried applying uniform heating across the entire layer 37 (near the ground), and also in a central block of cells only.  The test integrates successfully over two days using ExnerFoamH.  A grid-scale error is apparent when the heating is applied to the central block of cells:
+We have implemented the generalised Charney--Phillips formulation in an OpenFOAM model of the Euler equations.  We wanted to compare results on a uniform 2D mesh, so we chose to reproduce the Arakawa and Konor 1996 radiative heating test on an x--z plane.  We tested using ExnerFoamH (the Lorenz variant of the model from Weller and Shahrokhi 2014), and ExnerFoamCP (the Charney--Phillips variant that is being developed).  The mesh has 16x40 cells.  I tried applying uniform heating across the entire layer 37 (near the ground), and also in a central block of cells only.  The test integrates successfully over two days using ExnerFoamH.  A grid-scale error is apparent when the heating is applied to the central block of cells:
 
 This error might well be the Lorenz computational mode.  I tried the same test using ExnerFoamCP but the test crashes before two days.  Positive theta errors in the stratosphere are apparent after just a few timesteps:
 
@@ -41,7 +56,7 @@ I might find that I don't have time to explore the generalised C--P Euler model 
 
 # Durran & Blossey 2012 theta advection
 
-[Durran & Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) describe a compressible Boussinesq model that has a Charney--Phillip staggering and a simplistic centred differencing of theta.  Equation 41 describes theta advection:
+[Durran & Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) describe a compressible Boussinesq model that has a Charney--Phillips staggering and a simplistic centred differencing of theta.  Equation 41 describes theta advection:
 
     db/dt + <<u>^z delta_x b>^x + <<w>^z delta_z b>^z = 0
 
