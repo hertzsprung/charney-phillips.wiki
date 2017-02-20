@@ -60,7 +60,7 @@ I might find that I don't have time to explore the generalised C--P Euler model 
 
     db/dt + <<u>^z delta_x b>^x + <<w>^z delta_z b>^z = 0
 
-where `<a>^x` denotes a two-point average of `a` in the `x` direction, and `delta_x` is a two-point derivative in the `x` direction.
+where `<a>^x` denotes a two-point average of `a` in the `x` direction, and `delta_x` is a two-point derivative in the `x` direction.  It can easily be shown that, for a constant wind, this reduces to centred differencing.
 
 I've [implemented this advection scheme in python](https://github.com/hertzsprung/charney-phillips/tree/master/src/durran-blossey) and performed the same horizontal advection test.
 
@@ -70,4 +70,11 @@ Here's the tracer at t=0s, 5000s and 1000s.  Notice that it's correctly position
 Here's the errors at t=5000s and 10000s, note that the color scale is saturated:
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b_error.svg]]
 
-Not sure if there are any bugs in my python implementation but I suspect the numerical diffusion is because there's a lot of averaging in the discretisation.
+Not sure if there are any bugs in my python implementation because these errors seem far too big.
+
+# Next steps
+
+1. Remove the special `theta_f` -> `b_f` code from advectiveFoamF and just advect `theta_f` directly.  I think the `U_f & fvc::interpolate(fvc::grad(Tf))` formulation should be the generalisation of centred differencing.
+2. Replace the Durran and Blossey python implementation with simple centred differencing in an attempt to debug it.
+
+Should I then expect that Durran and Blossey and OpenFOAM codes are equivalent?
