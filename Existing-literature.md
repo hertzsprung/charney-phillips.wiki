@@ -179,6 +179,7 @@ of pressure lies between two zeros of potential temperature"
   
 * [Krishnamurti et al. 2007](https://doi.org/10.1111/j.1600-0870.2007.00278.x) ✅
   * Florida State University Global Spectral Model (FSU GSM) uses C--P staggering
+  * Centred differencing in the vertical
 
 * [Melvin et al. 2010](https://doi.org/10.1002/qj.603) ✅
   * UKMO vertical slice model uses C--P staggering
