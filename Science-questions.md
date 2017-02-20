@@ -3,7 +3,7 @@
   * Yamazaki et al. 2016
   * Cotter and Kuzmin 2016
 
-## What advection scheme have people used with C--P?
+## What advection schemes have people used with C--P?
   * Centred differencing: Durran and Blossey 2012
   * Semi-Lagrangian: Qian et al. 1998, Untch and Hortal 2004, Girard et al. 2005, Davies et al. 2005, XueSheng et al. 2007, Melvin et al. 2010, Wood et al. 2014, Girard et al. 2014
   * Finite element: Guerra and Ullrich 2016, Yamazaki et al. 2016, Cotter and Kuzmin 2016
