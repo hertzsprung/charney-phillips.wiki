@@ -40,6 +40,10 @@ Lorenz: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interi
 
 Charney--Phillips: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/face-horizontal-advection.png]]
 
+These large errors can be avoided if we take out the "zeroing" code which converts between `T_f`, `b_f` and `b`.  Now the results from `advectiveFoamF` are comparable to `advectionFoam`:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/face-horizontal-advection-without-bf-zeroing.png]]
+
 # Improving advection on faces
 
 I was thinking of using the cubicFit code to approximate gradients at faces rather than using it to approximate (interpolation) values.  However, cubicFit uses cell-centre data (`T`) and we are using face data (`T_f`) for Charney--Phillips!  So we need a different stencil?  How about this upwind-biased stencil which has twelve points:
@@ -67,9 +71,3 @@ I've [implemented this advection scheme in python](https://github.com/hertzsprun
 Here's the errors at t=5000s and 10000s:
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b_error.svg]]
 
-
-# Next steps
-
-1. Remove the special `theta_f` -> `b_f` code from advectiveFoamF and just advect `theta_f` directly.  I think the `U_f & fvc::interpolate(fvc::grad(Tf))` formulation should be the generalisation of centred differencing.
-
-Should I then expect that Durran and Blossey and OpenFOAM codes are equivalent?
