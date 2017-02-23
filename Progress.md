@@ -44,6 +44,10 @@ These large errors can be avoided if we take out the "zeroing" code which conver
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/face-horizontal-advection-without-bf-zeroing.png]]
 
+So let's see what the errors are associated with "zeroing" `b_f` on the side walls.  I've removed the advection and just done a single "round-trip" of the zeroing code on the initial tracer:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/zeroing_error.png]]
+
 # Improving advection on faces
 
 I was thinking of using the cubicFit code to approximate gradients at faces rather than using it to approximate (interpolation) values.  However, cubicFit uses cell-centre data (`T`) and we are using face data (`T_f`) for Charney--Phillips!  So we need a different stencil?  How about this upwind-biased stencil which has twelve points:
