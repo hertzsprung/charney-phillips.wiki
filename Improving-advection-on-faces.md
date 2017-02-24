@@ -10,10 +10,8 @@ You find the opposing faces of `f` and then find the faces that share vertices w
 
 We found that [the reconstruction and interpolation of `b_f` was highly inaccurate](https://github.com/hertzsprung/charney-phillips/wiki/Progress#advection-of-theta_f).  So let's not do that, let's change the gradient reconstruction to include values on horizontal faces and ignore values on vertical faces.  Let's also not bother doing any advection on vertical faces.  A simple stencil might look like this:
 
-For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  The resultant stencil looks like this:
-
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/centredStencil.svg]]
 
-This should let us fit `phi = a_1 + a_2 x + a_3 y` (I'm not sure about the cross term).  I've drawn vertical face values with grey crosses because they contain no useful information.
+For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  This should let us fit `phi = a_1 + a_2 x + a_3 y` (I'm not sure about the cross term).  I've drawn vertical face values with grey crosses because they contain no useful information.
 
 If this is successful on uniform quad meshes I will have to think about to generalise it.
