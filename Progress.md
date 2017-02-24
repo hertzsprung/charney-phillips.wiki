@@ -48,20 +48,6 @@ So let's see what the errors are associated with "zeroing" `b_f` on the side wal
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/zeroing_error.png]]
 
-# Improving advection on faces
-
-I was thinking of using the cubicFit code to approximate gradients at faces rather than using it to approximate (interpolation) values.  However, cubicFit uses cell-centre data (`T`) and we are using face data (`T_f`) for Charney--Phillips!  So we need a different stencil?  How about this upwind-biased stencil which has twelve points:
-
-[[https://cdn.rawgit.com/hertzsprung/charney-phillips/8b2c9c32/src/upwindBiasedFaceStencil.svg]]
-
-You find the opposing faces of `f` and then find the faces that share vertices with the original face, `f`, or the opposing faces.  I'm not sure what polynomial I'd want to fit to this stencil.  It looks like we have 5 locations in each direction so we could fit a quartic?  But a tensor product of a quartic would have 16 terms and our stencil above only has 12 points, so something would have to be dropped.  Could a stability analysis help us again?
-
-Before I embark upon coding all of this, can I think of simpler ways of calculating gradients using existing OpenFOAM machinery?
-
-Once I have a scheme that gives reasonable results for the horizontal advection test then I should also try vertical advection and solid body rotation on a plane.
-
-I might find that I don't have time to explore the generalised C--P Euler model because we will need a reasonable theta_f advection scheme first.  Hilary says this is fine.  But if this is the case, **I need to review existing literature to discover what schemes have already been tried**.
-
 # Durran & Blossey 2012 theta advection
 
 [Durran & Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) describe a compressible Boussinesq model that has a Charney--Phillips staggering and a simplistic centred differencing of theta.  Equation 41 describes theta advection:
@@ -81,4 +67,4 @@ So far, I've discovered that the "zeroing" code contributes to theta_f errors fa
 
 1. do we need to zero values on side faces at all?  If so, why?  Just to be consistent with traditional Charney--Phillips?
 2. how do I analyse the DoF in ExnerFoamH/CP?  Why would I expect ExnerFoamH with its Lorenz staggering to have too many DoF?
-3. If I stored potential temperature on all faces, would I expect this to be problematic?  why?
+3. If I stored potential temperature on all faces, would I expect this to be problematic?  YES: because there are twice as many DoF which we would expect to support computational modes.
