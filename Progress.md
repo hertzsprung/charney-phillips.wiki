@@ -48,6 +48,8 @@ So let's see what the errors are associated with "zeroing" `b_f` on the side wal
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/zeroing_error.png]]
 
+Given these results, I've [had some further ideas on how to improve advection](https://github.com/hertzsprung/charney-phillips/wiki/Improving-advection-on-faces).
+
 # Durran & Blossey 2012 theta advection
 
 [Durran & Blossey 2012](https://doi.org/10.1175/MWR-D-11-00088.1) describe a compressible Boussinesq model that has a Charney--Phillips staggering and a simplistic centred differencing of theta.  Equation 41 describes theta advection:
