@@ -12,6 +12,12 @@ We found that [the reconstruction and interpolation of `b_f` was highly inaccura
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/centredStencil.svg]]
 
-For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  This should let us fit `phi = a_1 + a_2 x + a_3 y` (I'm not sure about the cross term).  I've drawn vertical face values with grey crosses because they contain no useful information.
+For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  I've drawn vertical face values with grey crosses because they contain no useful information.  This should let us fit `phi = a_1 + a_2 x + a_3 y`.  I've set the origin of the stencil to be the centroid of `f`, but I haven't rotated the coordinate system.  Hence, I don't think adding the cross term `a_4 x y` would make any difference because, when differentiated, the value of the cross term is always zero at the face centroid.
 
-If this is successful on uniform quad meshes I will have to think about to generalise it.
+I've tested this in Python on a structured mesh.  I only store values on horizontal faces.  The results are comparable to [Durran and Blossey](https://github.com/hertzsprung/charney-phillips/wiki/Progress#durran--blossey-2012-theta-advection):
+
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/bilinear-leastsquares-b_error.svg]]
+
+TODO: report errors, compare errors with Durran and Blossey
+
+I will have to think about to generalise this approach to arbitrarily-structured meshes.
