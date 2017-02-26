@@ -18,6 +18,12 @@ I've tested this in Python on a structured mesh.  I only store values on horizon
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/bilinear-leastsquares-b_error.svg]]
 
-TODO: report errors, compare errors with Durran and Blossey
+I've calculated errors just by `sum(abs(b_error))` which doesn't account for face dimensions.  The errors are:
+
+    Durran and Blossey             6.321
+    5-point stencil least squares  6.893
+    4-point stencil least squares  6.841
+
+Removing the centre point from the gradient calculation appears to reduce errors slightly in this horizontal advection test.
 
 I will have to think about to generalise this approach to arbitrarily-structured meshes.
