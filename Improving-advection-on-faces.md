@@ -12,7 +12,7 @@ We found that [the reconstruction and interpolation of `b_f` was highly inaccura
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/centredStencil.svg]]
 
-For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  I've drawn vertical face values with grey crosses because they contain no useful information.  This should let us fit `phi = a_1 + a_2 x + a_3 y`.  I've set the origin of the stencil to be the centroid of `f`, but I haven't rotated the coordinate system.  Hence, I don't think adding the cross term `a_4 x y` would make any difference because, when differentiated, the value of the cross term is always zero at the face centroid.
+For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  I've drawn vertical face values with grey crosses because they contain no useful information.  This should let us fit `phi = a_1 + a_2 x + a_3 y`.  I've set the origin of the stencil to be the centroid of `f`, but I haven't rotated the coordinate system.
 
 I've tested this in Python on a structured mesh.  I only store values on horizontal faces.  The results are comparable to [Durran and Blossey](https://github.com/hertzsprung/charney-phillips/wiki/Progress#durran--blossey-2012-theta-advection):
 
@@ -24,8 +24,18 @@ I've calculated errors just by `sum(abs(b_error))` which doesn't account for fac
     5-point stencil no cross term   6.893
     4-point stencil no cross term   6.841
     5-point stencil with cross term 6.893
-    4-point stencil with corss term 6.841
+    4-point stencil with cross term 6.841
 
-Removing the centre point from the gradient calculation appears to reduce errors slightly in this horizontal advection test.
+Removing the centre point from the gradient calculation appears to reduce errors slightly in this horizontal advection test.  The cross term `a_4 x y` appears to make no difference on a structured mesh.
 
-I will have to think about to generalise this approach to arbitrarily-structured meshes.
+For a Charney--Phillips-like staggering on arbitrary meshes, I will try setting the [multiplier](arxiv.org/pdf/1702.00233.pdf#page=7) `m` for each stencil point based on the face orientation.  Unlike cubicFit, we will use a real number, not an integer, such that
+
+    m = | ghat . Sf | / |Sf|
+
+where `ghat` is the unit vector of gravity.
+
+## Implementation
+
+AtmosFOAM's [`extendedCentredFaceToFaceStencil`](https://github.com/AtmosFOAM/AtmosFOAM/blob/master/src/finiteVolume/fvMesh/extendedStencil/faceToFace/extendedCentredFaceToFaceStencil.H) might be a good starting point.  It says that it "gets access to faces on owner and neighbour cells".
+
+Should we try to create a custom `gradScheme` for use by advection?  That would fit naturally into [`advectiveFoamF`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/applications/solvers/advection/advectiveFoam/advectiveFoamF).
