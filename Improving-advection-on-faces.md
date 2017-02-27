@@ -38,4 +38,4 @@ where `ghat` is the unit vector of gravity.
 
 AtmosFOAM's [`extendedCentredFaceToFaceStencil`](https://github.com/AtmosFOAM/AtmosFOAM/blob/master/src/finiteVolume/fvMesh/extendedStencil/faceToFace/extendedCentredFaceToFaceStencil.H) might be a good starting point.  It says that it "gets access to faces on owner and neighbour cells".
 
-Should we try to create a custom `gradScheme` for use by advection?  That would fit naturally into [`advectiveFoamF`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/applications/solvers/advection/advectiveFoam/advectiveFoamF).
+I don't think we can use a `gradScheme` because it only operates on vol fields.  I see nothing in OpenFOAM that supports the calculation of gradients on surfaces using surfaceFields.
