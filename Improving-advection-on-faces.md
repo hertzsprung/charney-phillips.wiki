@@ -20,9 +20,11 @@ I've tested this in Python on a structured mesh.  I only store values on horizon
 
 I've calculated errors just by `sum(abs(b_error))` which doesn't account for face dimensions.  The errors are:
 
-    Durran and Blossey             6.321
-    5-point stencil least squares  6.893
-    4-point stencil least squares  6.841
+    Durran and Blossey              6.321
+    5-point stencil no cross term   6.893
+    4-point stencil no cross term   6.841
+    5-point stencil with cross term 6.893
+    4-point stencil with corss term 6.841
 
 Removing the centre point from the gradient calculation appears to reduce errors slightly in this horizontal advection test.
 
