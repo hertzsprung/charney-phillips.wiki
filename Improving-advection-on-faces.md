@@ -38,4 +38,4 @@ where `ghat` is the unit vector of gravity.
 
 AtmosFOAM's [`extendedCentredFaceToFaceStencil`](https://github.com/AtmosFOAM/AtmosFOAM/blob/master/src/finiteVolume/fvMesh/extendedStencil/faceToFace/extendedCentredFaceToFaceStencil.H) might be a good starting point.  It says that it "gets access to faces on owner and neighbour cells".
 
-I don't think we can use a `gradScheme` because it only operates on vol fields.  I see nothing in OpenFOAM that supports the calculation of gradients on surfaces using surfaceFields.
+We can't use a `gradScheme` because it only operates on vol fields.  I see nothing in OpenFOAM that supports the calculation of gradients on surfaces using surfaceFields.  **But** `extendedCentredFaceToFaceStencil` supports exactly this with its `weightedSum()` method.
