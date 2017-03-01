@@ -36,6 +36,22 @@ where `ghat` is the unit vector of gravity.
 
 ## Implementation
 
-AtmosFOAM's [`extendedCentredFaceToFaceStencil`](https://github.com/AtmosFOAM/AtmosFOAM/blob/master/src/finiteVolume/fvMesh/extendedStencil/faceToFace/extendedCentredFaceToFaceStencil.H) might be a good starting point.  It says that it "gets access to faces on owner and neighbour cells".
+AtmosFOAM's [`extendedCentredFaceToFaceStencil`](https://github.com/AtmosFOAM/AtmosFOAM/blob/master/src/finiteVolume/fvMesh/extendedStencil/faceToFace/extendedCentredFaceToFaceStencil.H) is a good starting point.  It says that it "gets access to faces on owner and neighbour cells".  Its stencil looks like this:
 
-We can't use a `gradScheme` because it only operates on vol fields.  I see nothing in OpenFOAM that supports the calculation of gradients on surfaces using surfaceFields.  **But** `extendedCentredFaceToFaceStencil` supports exactly this with its `weightedSum()` method.
+    TODO
+
+So this is a suitable first step towards our desired stencil, which includes these points and also includes faces that share vertices with the target face.
+
+We can't use a `gradScheme` because it only operates on vol fields.  I see nothing in OpenFOAM that supports the calculation of gradients on surfaces using surfaceFields.  **But**   I have implemented a [`sGradScheme`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/src/finiteVolume/finiteVolume/sGradSchemes/sGradScheme) interface that calculates gradients on surfaces and written a corresponding [`fcfBilinearFit`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/src/finiteVolume/finiteVolume/sGradSchemes/fcfBilinearFit) implementation.  `fcfBilinearFit` does a least squares fit of `phi = a_1 + a_2 x + a_3 y` onto the `extendedCentredFaceToFaceStencil`.  `extendedCentredFaceToFaceStencil` also supports gradient calculations via its `weightedSum()` method.
+
+The result of horizontal advection using this first cut of `fcfBilinearFit` looks like this:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitWithoutVertexFaces.png]]
+
+The errors are a bit bigger than those from Durran and Blossey or the Python least squares fit.  This is likely because both Durran and Blossey and Python have larger stencils in the `x` direction.
+
+# Next steps
+
+1. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
+2. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
+3. Plug this into ExnerFoam and see if it works.
