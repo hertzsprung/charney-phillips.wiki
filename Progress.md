@@ -48,6 +48,7 @@ So let's see what the errors are associated with "zeroing" `b_f` on the side wal
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/zeroing_error.png]]
 
+In summary, the "zeroing" code contributes to theta_f errors far more greatly than the simple advection scheme does.
 Given these results, I've [had some further ideas on how to improve advection](https://github.com/hertzsprung/charney-phillips/wiki/Improving-advection-on-faces).
 
 # Durran & Blossey 2012 theta advection
@@ -62,11 +63,3 @@ I've [implemented this advection scheme in python](https://github.com/hertzsprun
 
 Here's the errors at t=5000s and 10000s:
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b_error.svg]]
-
-# Next steps
-
-So far, I've discovered that the "zeroing" code contributes to theta_f errors far more greatly than the simple advection scheme does.  A few questions spring to mind:
-
-1. do we need to zero values on side faces at all?  If so, why?  Just to be consistent with traditional Charney--Phillips?
-2. how do I analyse the DoF in ExnerFoamH/CP?  Why would I expect ExnerFoamH with its Lorenz staggering to have too many DoF?
-3. If I stored potential temperature on all faces, would I expect this to be problematic?  YES: because there are twice as many DoF which we would expect to support computational modes.
