@@ -52,6 +52,7 @@ The errors are a bit bigger than those from Durran and Blossey or the Python lea
 
 # Next steps
 
-1. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
-2. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
-3. Plug this into ExnerFoam and see if it works.
+1. Test the first cut of `fcfBilinearFit` on a non-orthogonal mesh, e.g. horizontal advection over orography with a BTF mesh.
+2. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
+3. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
+4. Plug this into ExnerFoam and see if it works.
