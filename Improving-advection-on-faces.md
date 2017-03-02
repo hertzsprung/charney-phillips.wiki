@@ -38,7 +38,7 @@ where `ghat` is the unit vector of gravity.
 
 AtmosFOAM's [`extendedCentredFaceToFaceStencil`](https://github.com/AtmosFOAM/AtmosFOAM/blob/master/src/finiteVolume/fvMesh/extendedStencil/faceToFace/extendedCentredFaceToFaceStencil.H) is a good starting point.  It says that it "gets access to faces on owner and neighbour cells".  Its stencil looks like this:
 
-    TODO
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/fcfBilinearSmallStencil.svg]]
 
 So this is a suitable first step towards our desired stencil, which includes these points and also includes faces that share vertices with the target face.
 
