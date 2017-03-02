@@ -50,9 +50,16 @@ The result of horizontal advection using this first cut of `fcfBilinearFit` look
 
 The errors are a bit bigger than those from Durran and Blossey or the Python least squares fit.  This is likely because both Durran and Blossey and Python have larger stencils in the `x` direction.
 
+Things get worse on a BTF mesh.  Here's the same test over a 3000m-high mountain using a BTF mesh using the first cut of `fcfBilinearFit`:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitBTF3000m.png]]
+
+I'll compare this to the simplistic [`interpGrad`](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/src/finiteVolume/finiteVolume/sGradSchemes/interpGrad) sGradScheme.  `interpGrad` looks to be equally bad if not slightly worse:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/interpGradBTF3000m.png]]
+
 # Next steps
 
-1. Test the first cut of `fcfBilinearFit` on a non-orthogonal mesh, e.g. horizontal advection over orography with a BTF mesh.
-2. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
-3. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
-4. Plug this into ExnerFoam and see if it works.
+1. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
+2. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
+3. Plug this into ExnerFoam and see if it works.
