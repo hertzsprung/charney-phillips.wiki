@@ -62,6 +62,10 @@ I'll compare this to the simplistic [`interpGrad`](https://github.com/AtmosFOAM/
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/interpGradBTF3000m.png]]
 
+But, now that I've added vertex faces to the `fcfBilinearFit` stencil, results are greatly improved:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitWithVertexFacesBTF3000m.png]]
+
 # Next steps
 
 1. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
