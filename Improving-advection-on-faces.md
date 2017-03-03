@@ -70,7 +70,14 @@ But, now that I've added vertex faces to the `fcfBilinearFit` stencil, results a
 
 I tried adding the cross term `a_4 x y` to `fcfBilinearFit` but this caused problems.  First, trying to fit the cross term for 4-point stencils near boundaries [caused instabilities](https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearWithCrossTermsBoundaryInstability.png).  Second, even if I avoided fitting a cross-term near boundaries, the accuracy was still very bad.  So I'll omit the cross term for now.
 
+## Ignoring values on vertical faces
+
+Still only considering orthogonal quad meshes, I've removed any vertical faces from least squares fits.  The results look fine:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillips.png]]
+
 # Next steps
 
 1. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
-2. Plug this into ExnerFoam and see if it works.
+2. Think about how to reconstruct values on vertical faces.  How are these used in ExnerFoam?
+3. Plug the advection scheme into ExnerFoam and see if it works.
