@@ -48,7 +48,11 @@ The result of horizontal advection using this first cut of `fcfBilinearFit` look
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitWithoutVertexFaces.png]]
 
-The errors are a bit bigger than those from Durran and Blossey or the Python least squares fit.  This is likely because both Durran and Blossey and Python have larger stencils in the `x` direction.
+The errors are a bit bigger than those from Durran and Blossey or the Python least squares fit.  This is likely because both Durran and Blossey and Python have larger stencils in the `x` direction.  Adding the faces connected to vertices helps a bit:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitWithVertexFaces.png]]
+
+## BTF with a 3000m mountain
 
 Things get worse on a BTF mesh.  Here's the same test over a 3000m-high mountain using a BTF mesh using the first cut of `fcfBilinearFit`:
 
