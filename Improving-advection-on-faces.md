@@ -66,8 +66,11 @@ But, now that I've added vertex faces to the `fcfBilinearFit` stencil, results a
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitWithVertexFacesBTF3000m.png]]
 
+## Problems with adding cross term
+
+I tried adding the cross term `a_4 x y` to `fcfBilinearFit` but this caused problems.  First, trying to fit the cross term for 4-point stencils near boundaries [caused instabilities](https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearWithCrossTermsBoundaryInstability.png).  Second, even if I avoided fitting a cross-term near boundaries, the accuracy was still very bad.  So I'll omit the cross term for now.
+
 # Next steps
 
-1. Create a larger stencil that includes faces that share a vertex with the target face.  This should improve accuracy.
-2. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
-3. Plug this into ExnerFoam and see if it works.
+1. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
+2. Plug this into ExnerFoam and see if it works.
