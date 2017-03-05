@@ -63,3 +63,4 @@ I've [implemented this advection scheme in python](https://github.com/hertzsprun
 
 Here's the errors at t=10000s:
 
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b_error.svg]]
