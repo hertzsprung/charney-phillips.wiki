@@ -76,8 +76,13 @@ Still only considering orthogonal quad meshes, I've removed any vertical faces f
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillips.png]]
 
+## Using multipliers to permit diagonal faces
+
+I've added multipliers `m` to the SVD calculation.  This works except for purely vertical faces which have `m = 0` and cause the matrix to become singular.  I think this is [a bug in the OpenFOAM SVD implementation](https://bugs.openfoam.org/view.php?id=2486) because `python3-numpy` copes with the same matrix without issue.  Here's an error field for advection over the 3000m mountain with a BTF mesh:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillipsBTF3000m.png]]
+
 # Next steps
 
-1. Introduce multipliers to ignore vertical faces.  Then test this on non-orthogonal meshes.
-2. Think about how to reconstruct values on vertical faces.  How are these used in ExnerFoam?
-3. Plug the advection scheme into ExnerFoam and see if it works.
+1. Think about how to reconstruct values on vertical faces.  How are these used in ExnerFoam?
+2. Plug the advection scheme into ExnerFoam and see if it works.
