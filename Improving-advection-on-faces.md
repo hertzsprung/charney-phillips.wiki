@@ -82,6 +82,17 @@ I've added multipliers `m` to the SVD calculation.  This works except for purely
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillipsBTF3000m.png]]
 
+## Treatment of side walls
+
+Values of `theta_f` are still required by ExnerFoamCP on side walls.  So I will need to store reasonably accurate values on side walls.  Right now advection occurs on side walls the same way as any other wall: that is, only information on non-vertical walls is used in the stencil.  We can see a strong computational mode using this approach:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillipsBTF3000mNoZeroing.png]]
+
+A few other options:
+
+* skip advection on vertical walls and, instead, reconstruct their values from surrounding non-vertical faces
+* do advection on vertical walls differently to non-vertical faces.  TODO: like what?
+
 # Next steps
 
 1. Think about how to reconstruct values on vertical faces.  How are these used in ExnerFoam?
