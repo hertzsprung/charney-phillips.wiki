@@ -72,7 +72,7 @@ I tried adding the cross term `a_4 x y` to `fcfBilinearFit` but this caused prob
 
 ## Ignoring values on vertical faces
 
-Still only considering orthogonal quad meshes, I've removed any vertical faces from least squares fits.  The results look very similar to [Durran and Blossey Python code](https://github.com/hertzsprung/charney-phillips/wiki/Progress#durran--blossey-2012-theta-advection) only I think I might have subtracted the fields the wrong way round:
+Still only considering orthogonal quad meshes, I've removed any vertical faces from least squares fits.  The results look very similar to [Durran and Blossey Python code](https://github.com/hertzsprung/charney-phillips/wiki/Progress#durran--blossey-2012-theta-advection):
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillips.png]]
 
