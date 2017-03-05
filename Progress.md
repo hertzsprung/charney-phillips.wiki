@@ -62,4 +62,4 @@ where `<a>^x` denotes a two-point average of `a` in the `x` direction, and `delt
 I've [implemented this advection scheme in python](https://github.com/hertzsprung/charney-phillips/tree/master/src/durran-blossey) and performed the same horizontal advection test.  I'm using the same three-stage Runge-Kutta time-stepping as OpenFOAM.
 
 Here's the errors at t=10000s:
-[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/durran-blossey-b_error.svg]]
+
