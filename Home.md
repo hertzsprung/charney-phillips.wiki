@@ -1,3 +1,1 @@
-* [[Proposal]]
-* [[Existing literature]]
-* [[Science questions]]
+Welcome to the `charney-phillips` wiki.  See the sidebar navigation for an overview.
