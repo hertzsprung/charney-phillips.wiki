@@ -27,4 +27,4 @@ Grid-scale errors are visible in the theta_f field by t=3200s:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-heating-theta-diff-3200s.png]]
 
-We wondered whether this problem was due to inaccurate advection of theta_f.  So we thought we should investigate the advection scheme that was being used inside the Euler solver, ExnerFoamCP.
+We wondered whether this problem was due to inaccurate advection of theta_f.  So we thought we should investigate [[the advection scheme|Original OpenFOAM face advection scheme]] that was being used inside the Euler solver, ExnerFoamCP.
