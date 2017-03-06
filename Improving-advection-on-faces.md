@@ -95,5 +95,6 @@ A few other options:
 
 # Next steps
 
-1. Think about how to reconstruct values on vertical faces.  How are these used in ExnerFoam?
-2. Plug the advection scheme into ExnerFoam and see if it works.
+1. How to reconstruct cell centre values from surrounding faces?  Test this out with advectiveFoamF before plugging into ExnerFoamCP.
+2. Think about how best to reconstruct values on vertical faces.  How are these used in ExnerFoam?
+3. Plug the advection scheme into ExnerFoam and see if it works.
