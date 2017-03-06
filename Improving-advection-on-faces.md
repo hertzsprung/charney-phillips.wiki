@@ -8,13 +8,13 @@ You find the opposing faces of `f` and then find the faces that share vertices w
 
 # Idea #2
 
-We found that [the reconstruction and interpolation of `b_f` was highly inaccurate](https://github.com/hertzsprung/charney-phillips/wiki/Progress#advection-of-theta_f).  So let's not do that, let's change the gradient reconstruction to include values on horizontal faces and ignore values on vertical faces.  Let's also not bother doing any advection on vertical faces.  A simple stencil might look like this:
+We found that [[the reconstruction and interpolation of `b_f` was highly inaccurate|Original OpenFOAM face advection scheme]].  So let's not do that, let's change the gradient reconstruction to include values on horizontal faces and ignore values on vertical faces.  Let's also not bother doing any advection on vertical faces.  A simple stencil might look like this:
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/centredStencil.svg]]
 
 For a target face `f` that is oriented horizontally, find faces that share a vertex with `f`.  Also find faces that border cells that `f` connects.  I've drawn vertical face values with grey crosses because they contain no useful information.  This should let us fit `phi = a_1 + a_2 x + a_3 y`.  I've set the origin of the stencil to be the centroid of `f`, but I haven't rotated the coordinate system.
 
-I've tested this in Python on a structured mesh.  I only store values on horizontal faces.  The results are comparable to [Durran and Blossey](https://github.com/hertzsprung/charney-phillips/wiki/Progress#durran--blossey-2012-theta-advection):
+I've tested this in Python on a structured mesh.  I only store values on horizontal faces.  The results are comparable to [[Durran and Blossey|Durran & Blossey 2012 theta advection]]:
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/bilinear-leastsquares-b_error.svg]]
 
@@ -72,7 +72,7 @@ I tried adding the cross term `a_4 x y` to `fcfBilinearFit` but this caused prob
 
 ## Ignoring values on vertical faces
 
-Still only considering orthogonal quad meshes, I've removed any vertical faces from least squares fits.  The results look very similar to [Durran and Blossey Python code](https://github.com/hertzsprung/charney-phillips/wiki/Progress#durran--blossey-2012-theta-advection):
+Still only considering orthogonal quad meshes, I've removed any vertical faces from least squares fits.  The results look very similar to [[Durran and Blossey|Durran & Blossey 2012 theta advection]] Python code:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillips.png]]
 
