@@ -1,4 +1,10 @@
-**Progress**
+### Background
+
+* [[Proposal]]
+* [[Existing literature]]
+* [[Science questions]]
+
+### Progress
 
 * [[Original generalised Charney Phillips formulation]]
 * [[Original OpenFOAM face advection scheme]]
