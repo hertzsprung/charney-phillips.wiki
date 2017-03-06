@@ -16,4 +16,4 @@ So let's see what the errors are associated with "zeroing" `b_f` on the side wal
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/zeroing_error.png]]
 
 In summary, the "zeroing" code contributes to theta_f errors far more greatly than the simple advection scheme does.
-Given these results, I've [had some further ideas on how to improve advection](https://github.com/hertzsprung/charney-phillips/wiki/Advection-on-faces).
+Given these results, I've [[had some further ideas on how to improve advection|Improving advection on faces]].
