@@ -6,6 +6,10 @@ This is the simplest technique which is equivalent to a two-point average.  I ca
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/cellToFace1Dstencil.svg]]
 
+This reduces to a simple two-point average on a structured mesh.  The errors on such a mesh are small:
+
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/1DreconstructionError.svg]]
+
 ## cell-to-face-and-point-faces bilinear reconstruction
 
 This stencil is big enough to fit `theta = a_1 + a_2 x + a_3 z` but it is asymmetric.
