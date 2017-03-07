@@ -82,6 +82,20 @@ I've added multipliers `m` to the SVD calculation.  This works except for purely
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/fcfBilinearFitCharneyPhillipsBTF3000m.png]]
 
+Thinking more, I wondered whether multipliers really did any good.  To test this, I tried setting all multipliers to 1 (with vertical faces still excluded from any calculations).  I measured min/max values for all faces, and for non-vertical faces only:
+
+### ignoring vertical faces
+
+* with multipliers: min(Tf_diff) -0.58208816682586295155 to max(Tf_diff) 0.34802448445942602007
+* without multipliers: min(Tf_diff) -0.21452555655219057718 to max(Tf_diff) 0.17343518409403707592
+
+### including vertical faces
+
+* with multipliers: min(Tf_diff) -11.543080250978849932 to max(Tf_diff) 10.31132228648722382
+* without multipliers: min(Tf_diff) -6.920024126411398413 to max(Tf_diff) 6.5736561424070947268
+
+So it seems that the multipliers are hurting not helping.  So I am going to remove them for now.  But is there any issue with degrees-of-freedom when used in ExnerFoamCP?
+
 ## Treatment of side walls
 
 Values of `theta_f` are still required by ExnerFoamCP on side walls.  So I will need to store reasonably accurate values on side walls.  Right now advection occurs on side walls the same way as any other wall: that is, only information on non-vertical walls is used in the stencil.  We can see a strong computational mode using this approach:
