@@ -106,9 +106,3 @@ A few other options:
 
 * skip advection on vertical walls and, instead, reconstruct their values from surrounding non-vertical faces
 * do advection on vertical walls differently to non-vertical faces.  TODO: like what?
-
-# Next steps
-
-1. How to reconstruct cell centre values from surrounding faces?  Test this out with advectiveFoamF before plugging into ExnerFoamCP.
-2. Think about how best to reconstruct values on vertical faces.  How are these used in ExnerFoam?
-3. Plug the advection scheme into ExnerFoam and see if it works.
