@@ -4,7 +4,10 @@
 2. How to [[reconstruct values on vertical faces|Improving advection on faces#treatment-of-side-walls]]?  How are these used in ExnerFoam?
 3. Plug the advection scheme into ExnerFoamCP and see if it works.  Does it avoid the grid-scale oscillations seen in ExnerFoamH?
 
+Some questions arise regarding the advection scheme:
 
+* Is it inconsistent to advect values on vertical faces?  Is it consistent to reconstruct vertical face values instead?
+* If I choose to reconstruct them, I will be reconstructing both vertical face values and cell centre values using different stencils.  Is this OK?  Or is this inconsistent, too?
 
 ## Long-term
 
@@ -22,3 +25,7 @@ Suggested tests that we could use include:
 * 2D advection-only tests on meshes with conforming (and maybe non-conforming) refinement
   * 2D solid body rotation?
   * 2D deformational flow?
+
+Some questions about dynamics:
+
+* Charney--Phillips is all about obtaining the correct number of degrees-of-freedom (DoF).  In our generalisation we want the correct number of DoF, too.  How can we analyse this?  Via matrix decompositions?  I like to think about this as having a matrix equation that has a unique solution which is close to/converges on the truth.  Look at what [Thuburn and Woolings 2005](https://doi.org/10.1016/j.jcp.2004.08.018) do.
