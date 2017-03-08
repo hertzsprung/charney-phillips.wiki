@@ -3,3 +3,5 @@ I've modified `ExnerFoamCP` to use the `fcfBilinearFit` scheme for theta_f advec
 The next issue was that `linearCP` is doing something badly wrong on next to the upper boundary and something mildly wrong on the right-hand boundary:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/initialThetaReconstructionFaultyUpperBoundary.png]]
+
+The mild error was fixed by [setting the correct origin in the least squares reconstruction](https://github.com/AtmosFOAM/AtmosFOAM/commit/bcfa61660f6c404f8ffbdf093438fba2ce6f3c58).
