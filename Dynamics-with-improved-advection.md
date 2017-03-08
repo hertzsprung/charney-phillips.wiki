@@ -13,4 +13,10 @@ For example:
 
     stencil size 1 coeffs 4(0 0 2.36685830329e-06 0) faceI 4(1220 1331 1201 1219)
 
-There are 8 stencils with size 1, 37 stencils with size 3.  The size-3 stencils are at side boundaries and the size-1 stencils are near the upper boundary.  This explains the theta values that are close to zero at the upper boundary.  I've checked that `gravity.unitFaceNormal()` is calculated correctly on boundary faces.  Is 1e-12 too tight a tolerance?  Unlikely.  Or have I screwed up cell or face indexing somewhere?  More likely.
+There are 8 stencils with size 1, 37 stencils with size 3.  The size-3 stencils are at side boundaries and the size-1 stencils are near the upper boundary.  This explains the theta values that are close to zero at the upper boundary.  I've checked that `gravity.unitFaceNormal()` is calculated correctly on boundary faces.  I'd screwed up accessing boundary values, [fixed now using `fieldAccess`](https://github.com/AtmosFOAM/AtmosFOAM/commit/490d70eddff12f2509e39b30131fd0932497a164).
+
+Now that this is fixed, the results are much the same as they were with the old theta advection scheme.  D'oh!  Here's results at t=2000s, 3600s and 4400s:
+
+* [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/lorenzVersusCPheating2000s.png]]
+* [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/lorenzVersusCPheating3600s.png]]
+* [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/lorenzVersusCPheating4400s.png]]
