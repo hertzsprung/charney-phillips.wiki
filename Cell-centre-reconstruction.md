@@ -8,7 +8,12 @@ This is the simplest technique which is equivalent to a two-point average.  I ca
 
 This reduces to a simple two-point average on a structured mesh.  The errors on such a mesh are small:
 
-[[https://rawgit.com/hertzsprung/charney-phillips/master/src/1DreconstructionError.svg]]
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/1DreconstructionError.svg]]
+
+Results from OpenFOAM implementation on a BTF mesh with a 3000m mountain:
+
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/interim-results/cellCentre1DReconstructionErrorBTF3000m.png]]
+
 
 ## cell-to-face-and-point-faces bilinear reconstruction
 
