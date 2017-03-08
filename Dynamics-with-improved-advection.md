@@ -13,7 +13,4 @@ For example:
 
     stencil size 1 coeffs 4(0 0 2.36685830329e-06 0) faceI 4(1220 1331 1201 1219)
 
-There are 8 stencils with size 1, 37 stencils with size 3.  The size-3 stencils are at side boundaries and the size-1 stencils are near the upper boundary.  This explains the theta values that are close to zero at the upper boundary.
-
-* is gravity.unitFaceNormal() calculated correctly on boundary faces?
-* is 1e-12 too tight a tolerance?
+There are 8 stencils with size 1, 37 stencils with size 3.  The size-3 stencils are at side boundaries and the size-1 stencils are near the upper boundary.  This explains the theta values that are close to zero at the upper boundary.  I've checked that `gravity.unitFaceNormal()` is calculated correctly on boundary faces.  Is 1e-12 too tight a tolerance?
