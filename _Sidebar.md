@@ -11,5 +11,6 @@
 * [[Durran & Blossey 2012 theta advection]]
 * [[Improving advection on faces]]
 * [[Cell centre reconstruction]]
+* [[Dynamics with improved advection]]
 
 ### [[Next steps]]
