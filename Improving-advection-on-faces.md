@@ -104,5 +104,5 @@ Values of `theta_f` are still required by ExnerFoamCP on side walls.  So I will 
 
 A few other options:
 
-* skip advection on vertical walls and, instead, reconstruct their values from surrounding non-vertical faces
+* skip advection on vertical walls and, instead, reconstruct their values from surrounding non-vertical faces.  This strikes me as more "consistent" because it avoids two sets of advection that are partially decoupled.
 * do advection on vertical walls differently to non-vertical faces.  TODO: like what?
