@@ -2,7 +2,8 @@
 
 1. How to [[reconstruct cell centre values from surrounding faces|Cell centre reconstruction]]?
 2. How to [[reconstruct values on vertical faces|Improving advection on faces#treatment-of-side-walls]]?  How are these used in ExnerFoam?
-3. Plug the advection scheme into ExnerFoamCP and see if it works.  Does it avoid the grid-scale oscillations seen in ExnerFoamH?
+3. Using the rising bubble case, compare [[original ExnerFoamCP|Original generalised Charney Phillips formulation]] with the [[variant with improved advection|Dynamics with improved advection]].  Does the new version appear to be more accurate?
+4. How to excite the Lorenz computational mode?  Persevere with Arakawa and Konor heating test case?
 
 Some questions arise regarding the advection scheme:
 
