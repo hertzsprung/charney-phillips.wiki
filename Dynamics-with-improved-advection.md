@@ -36,4 +36,6 @@ Not bad! :grinning: :tada: :+1: Some ringing around the trailing edges in Charne
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingBubbleLorenzLinearAdvection.png]]
 
-Next I want to compare [old and new](https://github.com/AtmosFOAM/AtmosFOAM/commit/d7dc6a9ac567c79df8d0fd84c22eeb36df20f73b) versions of ExnerFoamCP to see how the old version performs on the rising bubble test.
+Comparing [old and new](https://github.com/AtmosFOAM/AtmosFOAM/commit/d7dc6a9ac567c79df8d0fd84c22eeb36df20f73b) versions of ExnerFoamCP we find that the old version worked just fine, perhaps even better, than the "improved" version:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingBubbleCPoriginalAdvection.png]]
