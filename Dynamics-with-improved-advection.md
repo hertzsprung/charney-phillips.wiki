@@ -35,3 +35,5 @@ This is the rising bubble after t=1000s, Charney--Phillips on the left, Lorenz (
 Not bad! :grinning: :tada: :+1: Some ringing around the trailing edges in Charney--Phillips.  Maybe this is due to the centred differencing?  To see how well centred differencing performed in the Lorenz model I've used `linear` divScheme for theta (momentum is still `linearUpwind`):
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingBubbleLorenzLinearAdvection.png]]
+
+Next I want to compare [old and new](https://github.com/AtmosFOAM/AtmosFOAM/commit/d7dc6a9ac567c79df8d0fd84c22eeb36df20f73b) versions of ExnerFoamCP to see how the old version performs on the rising bubble test.
