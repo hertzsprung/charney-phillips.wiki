@@ -26,3 +26,10 @@ Now that this is fixed, the results are much the same as they were with the old 
 So either the new advection scheme is *still* not accurate enough, or the problem is not related to theta advection.  My hunch is the latter.  I could try running some other tests: e.g. rising bubble or Schär gravity waves.
 
 ## Bryan and Fritsch 2002 rising bubble
+
+Hilary already has the [Bryan and Fritsch 2002 rising bubble](https://doi.org/10.1175/1520-0493(2002)130<2917:ABSFMN>2.0.CO;2) test [set up in AtmosFOAM](https://github.com/AtmosFOAM/AtmosFOAM/tree/master/run/warmBubble).
+This is the rising bubble after t=1000s, Charney--Phillips on the left, Lorenz on the right:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingBubble.png]]
+
+Not bad! :grinning: :tada: :+1: Some ringing around the trailing edges in Charney--Phillips.  Maybe this is due to the centred differencing?
