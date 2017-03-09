@@ -1,7 +1,8 @@
 ### Background
 
 * [[Proposal]]
-* [[Existing literature]]
+* [[Existing Charney Phillips literature]]
+* [[Existing mesh refinement literature]]
 * [[Science questions]]
 
 ### Progress
