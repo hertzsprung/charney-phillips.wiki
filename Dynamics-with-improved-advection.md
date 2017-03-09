@@ -44,7 +44,8 @@ Comparing [old and new](https://github.com/AtmosFOAM/AtmosFOAM/commit/d7dc6a9ac5
 
 Hilary suggested I change the initial theta profile to be just a single row instead of a circular bubble.  We hoped this might excite the Lorenz computational mode.  It didn't:
 
-* Lorenz [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingLineLorenz.png]]
+* Lorenz (linearUpwind) [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingLineLorenz.png]]
 * Charney--Phillips (original advection) [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingLineCP.png]]
+* Lorenz (linear) [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingLineLorenzLinear.png]]
 
 Charney--Phillips with "improved" advection looks very similar.
