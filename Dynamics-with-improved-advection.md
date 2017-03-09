@@ -39,3 +39,12 @@ Not bad! :grinning: :tada: :+1: Some ringing around the trailing edges in Charne
 Comparing [old and new](https://github.com/AtmosFOAM/AtmosFOAM/commit/d7dc6a9ac567c79df8d0fd84c22eeb36df20f73b) versions of ExnerFoamCP we find that the old version worked just fine, perhaps even better, than the "improved" version:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingBubbleCPoriginalAdvection.png]]
+
+### Rising "line"
+
+Hilary suggested I change the initial theta profile to be just a single row instead of a circular bubble.  We hoped this might excite the Lorenz computational mode.  It didn't:
+
+* Lorenz [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingLineLorenz.png]]
+* Charney--Phillips (original advection) [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/risingLineCP.png]]
+
+Charney--Phillips with "improved" advection looks very similar.
