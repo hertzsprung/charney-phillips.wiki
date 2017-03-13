@@ -1,11 +1,17 @@
-## Short-term
+How to excite the Lorenz computational mode?
 
-1. How to [[reconstruct cell centre values from surrounding faces|Cell centre reconstruction]]?
-2. How to [[reconstruct values on vertical faces|Improving advection on faces#treatment-of-side-walls]]?  How are these used in ExnerFoam?
-3. Using the rising bubble case, compare [[original ExnerFoamCP|Original generalised Charney Phillips formulation]] with the [[variant with improved advection|Dynamics with improved advection]].  Does the new version appear to be more accurate?
-4. How to excite the Lorenz computational mode?  Persevere with Arakawa and Konor heating test case?
+* persevere with Arakawa and Konor heating test case?
+* try the other Arakawa and Konor standing waves test?
+* Arakawa and Konor 3D test?
+* something else?
 
-Some questions arise regarding the advection scheme:
+## Advection-related
+
+* Compare `interpGrad` with `fcfBilinearFit`, and compare reconstruction methods
+* How to [[reconstruct cell centre values from surrounding faces|Cell centre reconstruction]]?
+* How to [[reconstruct values on vertical faces|Improving advection on faces#treatment-of-side-walls]]?
+
+Some questions about advection schemes:
 
 * Is it inconsistent to advect values on vertical faces?  Is it consistent to reconstruct vertical face values instead?
 * If I choose to reconstruct them, I will be reconstructing both vertical face values and cell centre values using different stencils.  Is this OK?  Or is this inconsistent, too?
