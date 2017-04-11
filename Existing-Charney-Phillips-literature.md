@@ -226,3 +226,6 @@ of pressure lies between two zeros of potential temperature"
 * [Yamazaki et al. 2016](https://arxiv.org/abs/1611.04929) ✅
   * A new advection scheme for temperature
   * Upwind DG method in the horizontal blended with Streamline Upwind Petrov Galerkin (SUPG) method in the vertical direction
+
+* [Yi and Park 2017](https://doi.org/10.1016/j.jcp.2017.02.067)
+  * Perform the computational mode test from Untch and Hortal 2004
