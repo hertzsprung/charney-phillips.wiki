@@ -156,6 +156,7 @@ of pressure lies between two zeros of potential temperature"
   * the FE method damps the Lorenz computational mode, suggest higher-order FE might even eliminate it
   * Holdaway et al. 2013 Part I say that ECMWF (presumably the FEM) is a modification of the Lorenz staggering -- is this true or is it unstaggered?
   * use semi-Lagrangian advection
+  * a new 3D global test case similar to Arakawa & Konor 1996 single-layer heating
 
 * [Thuburn and Woolings 2005](https://doi.org/10.1016/j.jcp.2004.08.018) ✅ 
   * Exhaustive testing of vertical configurations (vertical coordinate, prognostic variables, and staggering)
