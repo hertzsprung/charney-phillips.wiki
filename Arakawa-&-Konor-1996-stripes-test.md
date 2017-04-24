@@ -14,4 +14,4 @@ But after `ExnerFoamCP` runs, 0/theta looks like this:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/initialThetaAfterExnerFoamCP.png]]
 
-This makes me wonder if the interpolation from thetaf to theta is doing something wrong at the boundaries?
+This makes me wonder if the interpolation from thetaf to theta is doing something wrong at the boundaries?  It could certainly explain the theta_diff field that is seen before the model crashes.
