@@ -13,6 +13,7 @@
 * [[Improving advection on faces]]
 * [[Cell centre reconstruction]]
 * [[Dynamics with improved advection]]
-* [[Sine wave radiation profile]]
+* [[Sine wave profile]]
+* [[Arakawa & Konor 1996 stripes test]]
 
 ### [[Next steps]]
