@@ -1,7 +1,7 @@
 How to excite the Lorenz computational mode?
 
 * persevere with Arakawa and Konor heating test case?
-* try the other Arakawa and Konor standing waves test?
+* try the other Arakawa and Konor standing waves test? ▶️ [[I've just started looking at this|Arakawa & Konor 1996 stripes test]]
 * Arakawa and Konor 3D test?
 * something else?
 
