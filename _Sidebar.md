@@ -13,5 +13,6 @@
 * [[Improving advection on faces]]
 * [[Cell centre reconstruction]]
 * [[Dynamics with improved advection]]
+* [[Sine wave radiation profile]]
 
 ### [[Next steps]]
