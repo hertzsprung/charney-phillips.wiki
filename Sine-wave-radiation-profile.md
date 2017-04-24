@@ -2,4 +2,4 @@ Taking inspiration from [Untch and Hortal 2004](https://doi.org/10.1256/qj.03.17
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sineRadiation.png]]
 
-This didn't change anything for the `ExnerFoamH` or `ExnerFoamCP` runs, though.
+This didn't change anything very much for the `ExnerFoamH` or `ExnerFoamCP` runs, though.
