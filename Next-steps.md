@@ -1,10 +1,4 @@
-How to excite the Lorenz computational mode?
-
-* persevere with Arakawa and Konor heating test case?
-* try the other Arakawa and Konor standing waves test? ▶️ [[I've just started looking at this|Arakawa & Konor 1996 stripes test]]
-* Durran and Blossey 2012 gravity waves generator test?
-* Arakawa and Konor 3D test?
-* something else?
+Why does `exnerFoamCPinterpGrad` keep getting hotter aloft?
 
 ## Advection-related
 
