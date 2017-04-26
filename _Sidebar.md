@@ -15,5 +15,6 @@
 * [[Dynamics with improved advection]]
 * [[Sine wave profile]]
 * [[Arakawa & Konor 1996 stripes test]]
+* [[Widening the Arakawa & Konor domain]]
 
 ### [[Next steps]]
