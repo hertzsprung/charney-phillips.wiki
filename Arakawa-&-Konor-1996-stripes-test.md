@@ -15,3 +15,7 @@ But after `ExnerFoamCP` runs, 0/theta looks like this:
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/initialThetaAfterExnerFoamCP.png]]
 
 This makes me wonder if the interpolation from thetaf to theta is doing something wrong at the boundaries?  It could certainly explain the theta_diff field that is seen before the model crashes.
+
+## Fixing `sumFields`
+
+The `sumFields` app is used to add the theta anomalies to the background theta profile, but [it wasn't summing boundary values correctly](https://github.com/AtmosFOAM/AtmosFOAM-tools/commit/216f5f7c327f919f15990d893e3b70bf87ff5a0c).
