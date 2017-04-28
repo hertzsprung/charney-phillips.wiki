@@ -16,5 +16,6 @@
 * [[Sine wave profile]]
 * [[Arakawa & Konor 1996 stripes test]]
 * [[Improving the Arakawa & Konor domain]]
+* [[Schär waves test]]
 
 ### [[Next steps]]
