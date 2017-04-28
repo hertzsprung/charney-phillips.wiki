@@ -1,4 +1,4 @@
-Using `linearUpwind' for Lorenz model run and `exnerFoamCPinterpGrad` for Charney--Phillips, this is the result at t=3600s (a proper integration should run to t=18000s):
+Using `linearUpwind` for Lorenz model run and `exnerFoamCPinterpGrad` for Charney--Phillips, this is the result at t=3600s (a proper integration should run to t=18000s):
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesComparison.png]]
 
