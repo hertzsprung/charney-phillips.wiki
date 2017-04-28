@@ -29,3 +29,5 @@ The Charney--Phillips model is getting too hot aloft but there is no computation
 Finally I'm getting towards a useful test case that looks similar on Lorenz and Charney--Phillips model variants:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesComparison.png]]
+
+I ran at dz and dz/2 resolutions.  The Lorenz computational mode only appears with the grid-scale perturbation, not at dz/2 resolution.
