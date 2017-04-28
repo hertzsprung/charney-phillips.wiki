@@ -1,4 +1,4 @@
-Why does `exnerFoamCPinterpGrad` keep getting hotter aloft?
+We have demonstrated the Lorenz computational mode and have a Charney--Phillips model that is giving reasonable results in the Arakawa & Konor 1996 stripes test, and in the Schär mountain waves test.  I really want to test the Charney--Phillips model on more exotic meshes.  It would be great if I could trigger the computational mode on a non-uniform mesh and show that it is absent with the Charney--Phillips model.
 
 ## Advection-related
 
