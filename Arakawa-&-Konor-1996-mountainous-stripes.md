@@ -2,4 +2,4 @@ I've put a small mountain at the bottom of the domain (schaerCos, peakHeight=250
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainComparison.png]]
 
-Again the computational mode is present only with Lorenz.  But there are some noticeable numerical errors near the ground with Charney--Phillips that will need investigating.
+Again the computational mode is present only with Lorenz.  But there are some noticeable numerical errors near the ground with Charney--Phillips that will need investigating.  Also, a general cold bias is present in the Charney--Phillips model only.
