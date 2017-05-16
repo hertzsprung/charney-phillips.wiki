@@ -1,6 +1,7 @@
 ## General literature
 
 * Adaptive Atmospheric Modeling, Jörn Behrens
+* http://www-personal.umich.edu/~cjablono/amr.html
 * Adaptive Mesh Refinment -- Theory and Applications, Plewa, Linde and Weirs
 
 ## Conforming refinement of quadrilaterals
