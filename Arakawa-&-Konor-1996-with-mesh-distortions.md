@@ -1,3 +1,5 @@
+## A mountain and a basic terrain-following mesh
+
 I've put a small mountain at the bottom of the domain (schaerCos, peakHeight=250m, halfWidth=125km, wavelength=40km).  I've also fixed the fvSchemes to use midPoint interpolation and gradients and, importantly, uncorrected snGrad schemes.  Results after two days, Lorenz (left), Charney--Phillips (right):
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainComparison.png]]
@@ -7,5 +9,7 @@ Again the computational mode is present only with Lorenz.  But there are some no
 And the same results but high-resolution (hence no dz-scale perturbation)
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainComparisonHiRes.png]]
+
+## Rectangular domain with mesh distortions
 
 We wonder whether this error is caused by lower boundary condition problems or by the non-orthogonal treatment of theta, or both.  To try to hone in on the problem, we'll do the same test with no mountain but use edgeGrading to distort the mesh.
