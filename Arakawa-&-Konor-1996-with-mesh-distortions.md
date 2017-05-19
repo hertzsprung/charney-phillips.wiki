@@ -15,3 +15,5 @@ And the same results but high-resolution (hence no dz-scale perturbation)
 We wonder whether this error is caused by lower boundary condition problems or by the non-orthogonal treatment of theta, or both.  To try to hone in on the problem, we'll do the same test with no mountain but use edgeGrading to distort the mesh.
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/standingWaves-distortedMeshes.gif]]
+
+With Charney--Phillips, a hot blob develops in the middle of the atmosphere.
