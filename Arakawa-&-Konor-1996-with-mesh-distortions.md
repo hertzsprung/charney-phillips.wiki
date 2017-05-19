@@ -14,6 +14,10 @@ I suspect that the warming at the bottom is another reinforcing feedback when gr
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainCPzoom.png]]
 
+Yup! Changing top/bottom BCs to be fixedValue rather than calculated gives a better result (although maybe this is a cheat?)
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainCPnoBoundaryExtrapolation.png]]
+
 
 ## Rectangular domain with mesh distortions
 
