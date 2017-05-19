@@ -16,4 +16,4 @@ We wonder whether this error is caused by lower boundary condition problems or b
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/standingWaves-distortedMeshes.gif]]
 
-With Charney--Phillips, a hot blob develops in the middle of the atmosphere.
+With Charney--Phillips, a hot blob develops in the middle of the atmosphere.  The same blob is present though weaker in amplitude with a less distorted mesh.
