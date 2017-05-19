@@ -7,3 +7,5 @@ Again the computational mode is present only with Lorenz.  But there are some no
 And the same results but high-resolution (hence no dz-scale perturbation)
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainComparisonHiRes.png]]
+
+We wonder whether this error is caused by lower boundary condition problems or by the non-orthogonal treatment of theta, or both.  To try to hone in on the problem, we'll do the same test with no mountain but use edgeGrading to distort the mesh.
