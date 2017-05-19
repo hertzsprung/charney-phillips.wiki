@@ -10,6 +10,8 @@ And the same results but high-resolution (hence no dz-scale perturbation)
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainComparisonHiRes.png]]
 
+I suspect that the warming at the bottom is another reinforcing feedback when grad(theta) is extrapolated to the lower boundary.
+
 ## Rectangular domain with mesh distortions
 
 We wonder whether this error is caused by lower boundary condition problems or by the non-orthogonal treatment of theta, or both.  To try to hone in on the problem, we'll do the same test with no mountain but use edgeGrading to distort the mesh.  In this test, the theta perturbation is not placed on model layers but in Cartesian coordinates, so the perturbation may span more than two model layers.
