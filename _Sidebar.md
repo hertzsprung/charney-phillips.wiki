@@ -17,6 +17,6 @@
 * [[Arakawa & Konor 1996 stripes test]]
 * [[Improving the Arakawa & Konor domain]]
 * [[Schär waves test]]
-* [[Arakawa & Konor 1996 mountainous stripes]]
+* [[Arakawa & Konor 1996 with mesh distortions]]
 
 ### [[Next steps]]
