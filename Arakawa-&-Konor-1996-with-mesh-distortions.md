@@ -10,7 +10,10 @@ And the same results but high-resolution (hence no dz-scale perturbation)
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainComparisonHiRes.png]]
 
-I suspect that the warming at the bottom is another reinforcing feedback when grad(theta) is extrapolated to the lower boundary.
+I suspect that the warming at the bottom is another reinforcing feedback when grad(theta) is extrapolated to the lower boundary.  Here's a zoomed in version showing theta and thetaf:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/stripesMountainCPzoom.png]]
+
 
 ## Rectangular domain with mesh distortions
 
