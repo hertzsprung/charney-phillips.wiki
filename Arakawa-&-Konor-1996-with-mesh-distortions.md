@@ -26,3 +26,15 @@ We wonder whether this error is caused by lower boundary condition problems or b
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/standingWaves-distortedMeshes.gif]]
 
 With Charney--Phillips, a hot blob develops in the middle of the atmosphere.  The same blob is present though weaker in amplitude with a less distorted mesh.
+
+## Advection-only tests
+
+Perhaps the errors seen in the animation above are due to advection errors?  Certainly we've seen bad results from advection-only experiments using the theta advection scheme from exnerFoamCPinterpGrad.  I've included the necessary schemes to plug into advectiveFoamF.  There is a domain decomposition that causes the tracer to virtually disappear when it is transported from the left-hand block to the right-hand block.  So I'm running in serial until that gets fixed.
+
+T_diff errors on orthogonal mesh
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-orthogonal.png]]
+
+Non-orthogonal mesh results are similar
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-orthogonal.png]]
