@@ -21,7 +21,6 @@ We must address [[our original motivation|Proposal]] by considering two aspects:
 Suggested tests that we could use include:
 
 * [Arakawa and Konor 1996](https://doi.org/10.1175/1520-0493(1996)124%3C0511:VDOTPE%3E2.0.CO;2) tests
-  * 1D/2D radiative heating tests
   * 3D baroclinic instability? (perhaps too ambitious and less relevant because the mesh is trivial)
 * Schär 2002 mountain waves test on BTF/cut cells/slanted cells
 * 2D advection-only tests on meshes with conforming (and maybe non-conforming) refinement
