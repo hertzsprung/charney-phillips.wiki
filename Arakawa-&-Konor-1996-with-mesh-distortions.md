@@ -38,3 +38,8 @@ T_diff errors on orthogonal mesh
 Non-orthogonal mesh results are similar
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-nonorthogonal.png]]
+
+Next I should
+
+* check that advectiveFoamF's schemes are doing the same thing as exnerFoamCPinterpGrad (maybe try replacing the schemes with simple code directly in `advectiveFoamF.C`)
+* look at time evolution of internal energy: we know that exnerFoamCPinterpGrad's theta advection isn't conservative, but how bad is it on the edge-graded meshes compared to the equivalent orthogonal mesh?
