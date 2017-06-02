@@ -37,4 +37,4 @@ T_diff errors on orthogonal mesh
 
 Non-orthogonal mesh results are similar
 
-[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-orthogonal.png]]
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-nonorthogonal.png]]
