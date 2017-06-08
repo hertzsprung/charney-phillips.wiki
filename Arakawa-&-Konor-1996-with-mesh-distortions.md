@@ -39,7 +39,7 @@ Non-orthogonal mesh results are similar
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-nonorthogonal.png]]
 
-This makes me question whether advection is really the cause of the problem seen in the dynamics test on edge graded meshes.  Also notice that the domain is slightly hotter almost everywhere.
+This makes me question whether advection is really the cause of the problem seen in the dynamics test on edge graded meshes.
 
 Trying the same test with `div(phi,T) Gauss linear` with advectionFoam (Lorenz staggering):
 
