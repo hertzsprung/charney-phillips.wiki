@@ -39,7 +39,19 @@ Non-orthogonal mesh results are similar
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-nonorthogonal.png]]
 
-This makes me question whether advection is really the cause of the problem seen in the dynamics test on edge graded meshes.
+This makes me question whether advection is really the cause of the problem seen in the dynamics test on edge graded meshes.  Also notice that the domain is slightly hotter almost everywhere.
+
+Trying the same test with `div(phi,T) Gauss linear` with advectionFoam (Lorenz staggering):
+
+Orthogonal mesh
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/lorenz-advection-linear-orthogonal.png]]
+
+Non-orthogonal mesh
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/lorenz-advection-linear-nonorthogonal.png]]
+
+Errors are much smaller with advectionFoam compared to advectiveFoamF.
 
 ### Energy time series
 
@@ -59,9 +71,7 @@ Lorenz orthogonal
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/LorenzOrthogonalEnergy.png]]
 
-
 Next I should
 
-* compare advectiveFoamF results with advectionFoam
 * check that advectiveFoamF's schemes are doing the same thing as exnerFoamCPinterpGrad (maybe try replacing the schemes with simple code directly in `advectiveFoamF.C`)
 
