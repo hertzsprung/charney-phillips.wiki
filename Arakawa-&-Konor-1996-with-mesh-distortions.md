@@ -39,6 +39,8 @@ Non-orthogonal mesh results are similar
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/cp-advection-interpGrad-nonorthogonal.png]]
 
+This makes me question whether advection is really the cause of the problem seen in the dynamics test on edge graded meshes.
+
 Next I should
 
 * compare advectiveFoamF results with advectionFoam
