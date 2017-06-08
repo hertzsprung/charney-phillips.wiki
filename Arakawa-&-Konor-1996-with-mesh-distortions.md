@@ -41,6 +41,18 @@ Non-orthogonal mesh results are similar
 
 This makes me question whether advection is really the cause of the problem seen in the dynamics test on edge graded meshes.
 
+### Energy time series
+
+Charney--Phillips with edge grading
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/CPedgeGradingEnergy.png]]
+
+Lorenz with edge grading
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/LorenzEdgeGradingEnergy.png]]
+
+
+
 Next I should
 
 * compare advectiveFoamF results with advectionFoam
