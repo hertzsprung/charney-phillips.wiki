@@ -51,6 +51,13 @@ Lorenz with edge grading
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/LorenzEdgeGradingEnergy.png]]
 
+Charney--Phillips orthogonal
+
+TODO
+
+Lorenz orthogonal
+
+TODO
 
 
 Next I should
