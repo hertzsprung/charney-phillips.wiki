@@ -53,11 +53,11 @@ Lorenz with edge grading
 
 Charney--Phillips orthogonal
 
-TODO
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/CPorthogonalEnergy.png]]
 
 Lorenz orthogonal
 
-TODO
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/LorenzOrthogonalEnergy.png]]
 
 
 Next I should
