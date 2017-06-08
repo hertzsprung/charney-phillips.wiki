@@ -64,4 +64,4 @@ Next I should
 
 * compare advectiveFoamF results with advectionFoam
 * check that advectiveFoamF's schemes are doing the same thing as exnerFoamCPinterpGrad (maybe try replacing the schemes with simple code directly in `advectiveFoamF.C`)
-* look at time evolution of internal energy: we know that exnerFoamCPinterpGrad's theta advection isn't conservative, but how bad is it on the edge-graded meshes compared to the equivalent orthogonal mesh?
+
