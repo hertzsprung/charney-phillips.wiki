@@ -71,7 +71,15 @@ Lorenz orthogonal
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/LorenzOrthogonalEnergy.png]]
 
-Next I should
+## sum(T_diff) time series
 
-* check that advectiveFoamF's schemes are doing the same thing as exnerFoamCPinterpGrad (maybe try replacing the schemes with simple code directly in `advectiveFoamF.C`)
+Charney--Phillips
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/T_diff_globalSum-cp.png]]
+
+Lorenz
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/T_diff_globalSum-lorenz.png]]
+
+This suggests to me that we do indeed require conservative advection for Charney--Phillips.  In this advection test the advective form interpGrad scheme is warming up over time.
 
