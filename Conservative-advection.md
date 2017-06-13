@@ -28,5 +28,5 @@ I'm trying to work out why conservation is lost.  In a toy 3x2 grid with square 
 * non-square cells? ▶️ nope, toy 3x2 grid with non-square cells is still conserving
 * RK timestepping? ▶️ nope, toy 3x2 grid with RK timestepping is still conserving
 * Co number? ▶️ inconclusive, changing Co=0.1 with the toy 3x2 grid test is still conserving, changing dt for the Schaer-style advection is still non-conserving
-* tracer field?
+* tracer field? ▶️ nope, changing the tracer field in the toy 3x2 grid is still conserving
 * boundaries?
