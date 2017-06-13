@@ -32,4 +32,6 @@ I'm trying to work out why conservation is lost.  In a toy 3x2 grid with square 
 * integration length? ▶️ nope, running the toy 3x2 test for longer is still conserving
 * boundaries?
 
-*Aha*, [I've fixed it](https://github.com/AtmosFOAM/AtmosFOAM/commit/79dadb7da3937cfa3b43741505f994a3deb27e6e), at least on orthogonal meshes.  The scheme is still not conservative on non-orthogonal meshes, though.
+*Aha*, [I've fixed it](https://github.com/AtmosFOAM/AtmosFOAM/commit/79dadb7da3937cfa3b43741505f994a3deb27e6e), at least on orthogonal meshes.  The scheme is still not conservative on non-orthogonal meshes, though:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/advectionConservationFtimeseries.png]]
