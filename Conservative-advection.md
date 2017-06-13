@@ -21,3 +21,11 @@ However, this scheme prognoses `Tf` on all faces.  If I add the line
     Tf = mag(Tf * g.unitFaceNormal()) + (1.0 - mag(g.unitFaceNormal()))*fvc::interpolate(T);
 
 to fix the prognosed faces then we lose conservation again.
+
+I'm trying to work out why conservation is lost.  In a toy 3x2 grid with square cells the scheme is conservative (with a Co=1 and forward Euler timestepping).  Possible reasons that I'm losing conservation:
+
+* two-block domain? ▶️ nope, a single-block domain has the same error
+* non-square cells?
+* RK timestepping?
+* Co number?
+* boundaries?
