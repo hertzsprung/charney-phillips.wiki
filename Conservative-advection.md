@@ -8,7 +8,7 @@ First, I'll implement this for pure advection, then for dynamics.
 
 We can forget about `rhof` for pure advection.  I've implemented the scheme in advectionConservativeF and checked that it is indeed conservative by checking that the time series of sum(T_diff) ~= 0 for all time.
 
-Result on orthogonal mesh:
+Result on orthogonal mesh: (*note* this is a new result with conservation fixed)
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/advectionConservativeFortho.png]]
 
