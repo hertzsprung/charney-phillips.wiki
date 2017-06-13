@@ -27,5 +27,5 @@ I'm trying to work out why conservation is lost.  In a toy 3x2 grid with square 
 * two-block domain? ▶️ nope, a single-block domain has the same error
 * non-square cells?
 * RK timestepping?
-* Co number?
+* Co number? ▶️ inconclusive, changing Co=0.1 with the toy 3x2 grid test doesn't affect conservation, changing dt for the Schaer-style advection does affect conservation
 * boundaries?
