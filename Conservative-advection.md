@@ -54,3 +54,5 @@ Energy conservation is OK on orthogonal meshes with either of these schemes.  Wi
 and with `div(...)/rhof`:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/divideByRhofLast.png]]
+
+But results are unstable on non-orthogonal, edge-graded meshes :(
