@@ -56,3 +56,7 @@ and with `div(...)/rhof`:
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/divideByRhofLast.png]]
 
 But results are unstable on non-orthogonal, edge-graded meshes :(
+
+# Orthogonal mesh with rotated gravity
+
+Setting gravity to be [1, 0, -1] means it's at 45 degrees to the mesh.  An advection test shows extremely diffusive results and a lack of conservation with advectionConservativeF.
