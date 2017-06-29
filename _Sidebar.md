@@ -19,5 +19,6 @@
 * [[Schär waves test]]
 * [[Arakawa & Konor 1996 with mesh distortions]]
 * [[Conservative advection]]
+* [[Arakawa & Konor 1996 with background flow]]
 
 ### [[Next steps]]
