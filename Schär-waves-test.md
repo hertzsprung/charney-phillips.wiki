@@ -10,7 +10,7 @@ There's still what looks like separation over the mountain but not in the lee, w
 
 ## Using Schär waves to exist the computational mode
 
-It looks as if the computational mode is (weakly) excited using u=0.5ms^-1 and coarser grid spacings of, e.g. dz=1km:
+It looks as if the computational mode is (weakly) excited using u=0.5ms^-1 and coarser grid spacings of, e.g. dz=1km.   All results at t=7200s:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesUnperturbed30.png]]
 
