@@ -7,3 +7,15 @@ Perhaps not surprising that advection is more accurate for Lorenz.  Advection mi
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesCPcalculatedBCs.png]]
 
 There's still what looks like separation over the mountain but not in the lee, where errors are growing because of the reinforcing feedback with extrapolation onto the lower boundary.
+
+## Using Schär waves to exist the computational mode
+
+It looks as if the computational mode is (weakly) excited using u=0.5ms^-1 and coarser grid spacings of, e.g. dz=1km:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesUnperturbed30.png]]
+
+This is less visible at dz=666m and dz=500m:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesUnperturbed45.png]]
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesUnperturbed60.png]]
