@@ -19,3 +19,15 @@ This is less visible at dz=666m and dz=500m:
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesUnperturbed45.png]]
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesUnperturbed60.png]]
+
+### With a perturbation
+
+Same test results but with an initial perturbation like this:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesPerturbedInitial.png]]
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesPerturbed30.png]]
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesPerturbed45.png]]
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/schaerWavesPerturbed60.png]]
