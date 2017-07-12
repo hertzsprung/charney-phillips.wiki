@@ -104,3 +104,11 @@ Conservation is worse again with fvcReconstructCP but, perhaps strangely, we los
 ## `linearCP` versus `fvcReconstructCP`
 
 Results with `linearCP` are identical to those with `fvcReconstructCP`, at least for meshes without off-vertical faces.  I won't pursue linearCP any further for now.
+
+## `fcfBilinearFit`
+
+fcfBilinearFit ignores values on vertical faces, hence it isn't affected by the cell-to-face reconstruction step.  Although fcfBilinearFit might be more accurate than interpGrad (looks like it in the eyeball norm) it is perhaps not as good at conservation.
+
+Orthogonal mesh: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingFcfBilinearFitFvcReconstructCP.png]]
+
+edgeGrading mesh: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingFcfBilinearFitFvcReconstructCP.png]]
