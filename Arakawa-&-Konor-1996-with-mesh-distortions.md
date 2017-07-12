@@ -83,3 +83,13 @@ Lorenz
 
 This suggests to me that we do indeed require conservative advection for Charney--Phillips.  In this advection test the advective form interpGrad scheme is warming up over time.
 
+# Advection results were wrong!
+
+This was because of a bug in the cell-to-face interpolation: `mag(Tf*g.unitFaceNormal())` (incorrect) is not the same as `Tf*mag(g.unitFaceNormal())` (correct) when `Tf` is negative.  The new results are with interpGrad and fvcReconstructCP.
+
+On an orthogonal mesh with or without cell-to-face interpolation, conservation is perfect:
+
+No cell-to-face interpolation: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingInterpGradNoReconstruct.png]]
+
+With fvcReconstructCP: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingInterpGradFvcReconstructCP.png]]
+
