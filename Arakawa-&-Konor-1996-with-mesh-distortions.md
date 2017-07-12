@@ -100,3 +100,7 @@ On a non-orthogonal mesh with edgeGrading, conservation is not perfect but still
 Conservation is worse again with fvcReconstructCP but, perhaps strangely, we lose mass instead of gaining mass as occurs in the exnerFoamCPinterpGrad test:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingInterpGradFvcReconstructCP.png]]
+
+## `linearCP` versus `fvcReconstructCP`
+
+Results with `linearCP` are identical to those with `fvcReconstructCP`, at least for meshes without off-vertical faces.  I won't pursue linearCP any further for now.
