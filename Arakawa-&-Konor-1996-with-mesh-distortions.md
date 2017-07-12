@@ -71,7 +71,9 @@ Lorenz orthogonal
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/LorenzOrthogonalEnergy.png]]
 
-## sum(T_diff) time series
+## sum(T_diff) time series (now found to be incorrect!)
+
+This was because of a bug in the cell-to-face interpolation: `mag(Tf*g.unitFaceNormal())` (incorrect) is not the same as `Tf*mag(g.unitFaceNormal())` (correct) when `Tf` is negative.  The new results are with interpGrad and fvcReconstructCP.  The updated discussion is [on a separate page](Advection with mesh distortions).
 
 Charney--Phillips
 
@@ -81,36 +83,4 @@ Lorenz
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/T_diff_globalSum-lorenz.png]]
 
-This suggests to me that we do indeed require conservative advection for Charney--Phillips.  In this advection test the advective form interpGrad scheme is warming up over time.
-
-# Advection results were wrong!
-
-This was because of a bug in the cell-to-face interpolation: `mag(Tf*g.unitFaceNormal())` (incorrect) is not the same as `Tf*mag(g.unitFaceNormal())` (correct) when `Tf` is negative.  The new results are with interpGrad and fvcReconstructCP.
-
-On an orthogonal mesh with or without cell-to-face interpolation, conservation is perfect:
-
-No cell-to-face interpolation: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingInterpGradNoReconstruct.png]]
-
-With fvcReconstructCP: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingInterpGradFvcReconstructCP.png]]
-
-On a non-orthogonal mesh with edgeGrading, conservation is not perfect but still very good without any cell-to-face interpolation:
-
-[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingInterpGradNoReconstruct.png]]
-
-Conservation is worse again with fvcReconstructCP but, perhaps strangely, we lose mass instead of gaining mass as occurs in the exnerFoamCPinterpGrad test:
-
-[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingInterpGradFvcReconstructCP.png]]
-
-Non-conservation is twice as bad when I halve the timestep from dt=25s to dt=12.5s.
-
-## `linearCP` versus `fvcReconstructCP`
-
-Results with `linearCP` are identical to those with `fvcReconstructCP`, at least for meshes without off-vertical faces.  I won't pursue linearCP any further for now.
-
-## `fcfBilinearFit`
-
-fcfBilinearFit ignores values on vertical faces, hence it isn't affected by the cell-to-face reconstruction step.  Although fcfBilinearFit might be more accurate than interpGrad (looks like it in the eyeball norm) it is perhaps not as good at conservation.
-
-Orthogonal mesh: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingFcfBilinearFitFvcReconstructCP.png]]
-
-edgeGrading mesh: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingFcfBilinearFitFvcReconstructCP.png]]
+These (incorrect) plots suggested to me that we do indeed require conservative advection for Charney--Phillips.  In this advection test the advective form interpGrad scheme is warming up over time.
