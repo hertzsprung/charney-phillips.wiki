@@ -73,7 +73,7 @@ Lorenz orthogonal
 
 ## sum(T_diff) time series (now found to be incorrect!)
 
-This was because of a bug in the cell-to-face interpolation: `mag(Tf*g.unitFaceNormal())` (incorrect) is not the same as `Tf*mag(g.unitFaceNormal())` (correct) when `Tf` is negative.  The new results are with interpGrad and fvcReconstructCP.  The updated discussion is [on a separate page](Advection with mesh distortions).
+This was because of a bug in the cell-to-face interpolation: `mag(Tf*g.unitFaceNormal())` (incorrect) is not the same as `Tf*mag(g.unitFaceNormal())` (correct) when `Tf` is negative.  The new results are with interpGrad and fvcReconstructCP.  The updated discussion is [[on a separate page|Advection with mesh distortions]].
 
 Charney--Phillips
 
