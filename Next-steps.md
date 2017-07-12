@@ -2,7 +2,6 @@ We have demonstrated the Lorenz computational mode and have a Charney--Phillips 
 
 ## Advection-related
 
-* Compare `interpGrad` with `fcfBilinearFit`, and compare reconstruction methods
 * How to [[reconstruct cell centre values from surrounding faces|Cell centre reconstruction]]?
 * How to [[reconstruct values on vertical faces|Improving advection on faces#treatment-of-side-walls]]?
 
