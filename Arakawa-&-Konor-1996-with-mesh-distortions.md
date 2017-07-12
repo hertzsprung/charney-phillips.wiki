@@ -101,6 +101,8 @@ Conservation is worse again with fvcReconstructCP but, perhaps strangely, we los
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingInterpGradFvcReconstructCP.png]]
 
+Non-conservation is twice as bad when I halve the timestep from dt=25s to dt=12.5s.
+
 ## `linearCP` versus `fvcReconstructCP`
 
 Results with `linearCP` are identical to those with `fvcReconstructCP`, at least for meshes without off-vertical faces.  I won't pursue linearCP any further for now.
