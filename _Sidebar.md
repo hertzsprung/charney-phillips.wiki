@@ -18,6 +18,7 @@
 * [[Improving the Arakawa & Konor domain]]
 * [[Schär waves test]]
 * [[Arakawa & Konor 1996 with mesh distortions]]
+* [[Advection with mesh distortions]]
 * [[Conservative advection]]
 * [[Arakawa & Konor 1996 with background flow]]
 
