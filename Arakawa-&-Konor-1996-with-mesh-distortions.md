@@ -93,3 +93,10 @@ No cell-to-face interpolation: [[https://github.com/hertzsprung/charney-phillips
 
 With fvcReconstructCP: [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfSimpleGradingInterpGradFvcReconstructCP.png]]
 
+On a non-orthogonal mesh with edgeGrading, conservation is not perfect but still very good without any cell-to-face interpolation:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingInterpGradNoReconstruct.png]]
+
+Conservation is worse again with fvcReconstructCP but, perhaps strangely, we lose mass instead of gaining mass as occurs in the exnerFoamCPinterpGrad test:
+
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/sumTfEdgeGradingInterpGradFvcReconstructCP.png]]
