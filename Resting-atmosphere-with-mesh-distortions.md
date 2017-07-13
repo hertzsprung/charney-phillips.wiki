@@ -6,6 +6,9 @@ Lorenz 4x edgeGrading:
 Lorenz 2x edgeGrading:
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/restingLorenzEdgeGrading2.png]]
 
+Charney--Phillips 4x edgeGrading:
+[[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/restingCPEdgeGrading4.png]]
+
 Charney--Phillips 2x edgeGrading:
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/restingCPEdgeGrading2.png]]
 
