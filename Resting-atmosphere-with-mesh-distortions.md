@@ -1,0 +1,1 @@
+I've run the same [[Arakawa & Konor tests|Arakawa & Konor 1996 with mesh distortions]] with edgeGraded meshes but without the initial theta perturbation.  I tried 2x and 4x edgeGrading using ExnerFoamH and ExnerFoamCPinterpGrad.
