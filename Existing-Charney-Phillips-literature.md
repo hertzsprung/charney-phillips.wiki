@@ -230,3 +230,6 @@ of pressure lies between two zeros of potential temperature"
 
 * [Yi and Park 2017](https://doi.org/10.1016/j.jcp.2017.02.067)
   * Perform the computational mode test from Untch and Hortal 2004
+
+* [Bell and White 2017](https://doi.org/10.1016/j.ocemod.2017.08.001)
+  * Lorenz staggering in ocean models causes instability due to vertical averaging of advection of relative vorticity
