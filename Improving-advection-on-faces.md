@@ -116,3 +116,4 @@ For a target face, find the cells connected to the face vertices, then find all 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/bigCentredStencil.svg]]
 
 Although Tf is not used on vertical faces, where it is needed in the dynamics solver, it can be approximated using the values at faces connected with the vertices of the target vertical face.
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/verticalApprox.svg]]
