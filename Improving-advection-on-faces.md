@@ -6,7 +6,7 @@ I was thinking of using the cubicFit code to approximate gradients at faces rath
 
 You find the opposing faces of `f` and then find the faces that share vertices with the original face, `f`, or the opposing faces.  I'm not sure what polynomial I'd want to fit to this stencil.  It looks like we have 5 locations in each direction so we could fit a quartic?  But a tensor product of a quartic would have 16 terms and our stencil above only has 12 points, so something would have to be dropped.  Could a stability analysis help us again?
 
-# Idea #2
+# Idea #2: fcfBilinearFit
 
 We found that [[the reconstruction and interpolation of `b_f` was highly inaccurate|Original OpenFOAM face advection scheme]].  So let's not do that, let's change the gradient reconstruction to include values on horizontal faces and ignore values on vertical faces.  Let's also not bother doing any advection on vertical faces.  A simple stencil might look like this:
 
@@ -107,7 +107,7 @@ A few other options:
 * skip advection on vertical walls and, instead, reconstruct their values from surrounding non-vertical faces.  This strikes me as more "consistent" because it avoids two sets of advection that are partially decoupled.
 * do advection on vertical walls differently to non-vertical faces.  TODO: like what?
 
-# Idea 3
+# Idea 3: 3x3 stencil
 
 Another idea for advective form theta advection.  I haven't thought about arbitrary meshes yet.  Advection only happens on horizontal faces.  Nothing is advected on vertical faces.
 
@@ -117,3 +117,9 @@ For a target face, find the cells connected to the face vertices, then find all 
 
 Although Tf is not used on vertical faces, where it is needed in the dynamics solver, it can be approximated using the values at faces connected with the vertices of the target vertical face.
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/verticalApprox.svg]]
+
+# Idea 4: 2x3 upwinded
+
+Find upwind vertex connected to target face, find adjacent cells, then find faces bordering those cells.
+
+[[https://rawgit.com/hertzsprung/charney-phillips/master/src/upwind2x3Stencil.svg]]
