@@ -11,3 +11,5 @@ In the second experiment, we first refresh Tf: `Tf = |g.n| * Tf + (1-|g.n|) * in
 `grad(Tf)` at the target face is (0,0) and so Tf=1 after a timestep: that is, nothing has been advected at the target face.  However, the `interp(grad(Tf))` generates non-zero Tf values for faces near the target face.  Refreshing Tf again spreads the solution out even further:
 
 [[https://github.com/hertzsprung/charney-phillips/blob/master/src/interim-results/4x4Mesh/withTfRefresh.png]]
+
+The accompanying case is at [[https://github.com/hertzsprung/charney-phillips/tree/master/src/4x4mesh]].
