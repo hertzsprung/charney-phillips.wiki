@@ -118,8 +118,12 @@ For a target face, find the cells connected to the face vertices, then find all 
 Although Tf is not used on vertical faces, where it is needed in the dynamics solver, it can be approximated using the values at faces connected with the vertices of the target vertical face.
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/verticalApprox.svg]]
 
+This was stable but inaccurate when I tried it in Python.
+
 # Idea 4: 2x3 upwinded
 
 Find upwind vertex connected to target face, find adjacent cells, then find faces bordering those cells.
 
 [[https://rawgit.com/hertzsprung/charney-phillips/master/src/upwind2x3Stencil.svg]]
+
+This was unstable when I tried it in Python.
