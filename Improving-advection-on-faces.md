@@ -1,4 +1,4 @@
-Using weighted least-squares gradient approximations appears to be standard practice for FVM, e.g. [Jayantha and Turner 2010](https://doi.org/10.1080/104077901753243179).  It seems logical to use the weighted least-squares approach for solving transport in advective form.
+Using weighted least-squares gradient approximations appears to be standard practice for FVM, e.g. [Jayantha and Turner 2010](https://doi.org/10.1080/104077901753243179).  It seems logical to use the weighted least-squares approach for solving transport in advective form.  Also see https://en.wikipedia.org/wiki/Numerical_differentiation.
 
 #  Idea #1
 
