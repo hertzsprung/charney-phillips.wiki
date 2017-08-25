@@ -1,3 +1,5 @@
+Using weighted least-squares gradient approximations appears to be standard practice for FVM, e.g. [Jayantha and Turner 2010](https://doi.org/10.1080/104077901753243179).  It seems logical to use the weighted least-squares approach for solving transport in advective form.
+
 #  Idea #1
 
 I was thinking of using the cubicFit code to approximate gradients at faces rather than using it to approximate (interpolation) values.  However, cubicFit uses cell-centre data (`T`) and we are using face data (`T_f`) for Charney--Phillips!  So we need a different stencil?  How about this upwind-biased stencil which has twelve points:
