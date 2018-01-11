@@ -233,3 +233,7 @@ of pressure lies between two zeros of potential temperature"
 
 * [Bell and White 2017](https://doi.org/10.1016/j.ocemod.2017.08.001)
   * Lorenz staggering in ocean models causes instability due to vertical averaging of advection of relative vorticity
+
+* [Konor and Randall 2018a](https://doi.org/10.5194/gmd-2017-234), [Konor and Randall 2018b](https://doi.org/10.5194/gmd-2017-235)
+  * Comparison of Lorenz and C--P and various horizontal staggerings with anelastic model
+  * Dispersion derivation demonstrates computational mode in Lorenz and absence of computational mode in C--P
